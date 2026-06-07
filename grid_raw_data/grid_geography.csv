@@ -1,0 +1,104 @@
+location_id,grid_zone,state_province,region,country,grid_postal_code,substation_count,grid_voltage_level_kv
+LOC-0001,Zone-G,Tripura,Central,India,2126-CJ,,400
+LOC-0002,Zone-H,gandaki,EAST,Nepal,8861-BF,10.0,33
+LOC-0003,Zone-I,southern,West,Sri Lanka,5819-MY,11.0,33
+LOC-0004,Zone-C,Rangpur,East,Bangladesh,5604-AY,5.0,66
+LOC-0005,Zone-G,Maharashtra,South,India,1839-HK,21.0,230
+LOC-0006,Zone-C,rangpur,East,Bangladesh,6224-TR,3.0,400
+LOC-0007,Zone-A,Sylhet,West,Bangladesh,7212-BR,4.0,33
+LOC-0008,Zone-D,Rajshahi,West,Bangladesh,6471-XQ,,230
+LOC-0009,Zone-A,RANGPUR,North,Bangladesh,,6.0,400
+LOC-0010,Zone-C,Khulna,East,Bangladesh,,7.0,66
+LOC-0011,Zone-D,Rangpur,WEST,Bangladesh,9657-VB,16.0,230
+LOC-0012,Zone-B,dhaka,South,Bangladesh,9245-MS,19.0,230
+LOC-0013,Zone-G,Maharashtra,South,India,3752-ZU,8.0,66
+LOC-0014,Zone-H,Gandaki,East,Nepal,4793-UY,3.0,132
+LOC-0015,Zone-H,LUMBINI,EAST,Nepal,4651-KM,,132
+LOC-0016,Zone-H,lumbini,East,Nepal,9828-BU,13.0,33
+LOC-0017,Zone-F,Odisha,East,India,7374-SE,20.0,66
+LOC-0018,Zone-G,Tripura,South,India,6724-PQ,,400
+LOC-0019,zone-a,barisal,North,Bangladesh,2661-CM,,400
+LOC-0020,Zone-A,Rangpur,North,Bangladesh,7968-GS,24.0,33
+LOC-0021,Zone-F,West  Bengal,North,India,6805-SZ,19.0,33
+LOC-0022,ZONE-C,,East,Bangladesh,8911-XP,,230
+LOC-0023,Zone-D,Barisal,North,Bangladesh,5290-KP,8.0,400
+LOC-0024,Zone-I,CENTRAL,West,Sri Lanka,6561-AG,2.0,132
+LOC-0025,Zone-B,,South,bangladesh,,25.0,11
+LOC-0026,Zone-B,KHULNA,South,Bangladesh,9375-ZD,16.0,66
+LOC-0027,ZONE-A,Khulna,north,bangladesh,9825-BE,,132
+LOC-0028,zone-d,dhaka,West,Bangladesh,1461-HU,14.0,33
+LOC-0029,Zone-I,,West,Sri Lanka,2545-DY,10.0,33
+LOC-0030,Zone-E,tripura,Central,India,3875-EG,24.0,132
+LOC-0031,Zone-I,SOUTHERN,West,Sri Lanka,7751-TC,11.0,11
+LOC-0032,Zone-C,,East,Bangladesh,1051-RZ,5.0,11
+LOC-0033,Zone-C,DHAKA,Central,Bangladesh,2382-JK,2.0,66
+LOC-0034,Zone-A,,North,Bangladesh,5867-OZ,11.0,400
+LOC-0035,zone-j,Balochistan,Central,pakistan,6226-ZB,,33
+LOC-0036,Zone-E,Tripura,South,India,,19.0,33
+LOC-0037,Zone-E,Bihar,Central,India,0334-WT,20.0,400
+LOC-0038,Zone-A,Sylhet,North,Bangladesh,1918-LX,14.0,11
+LOC-0039,Zone-I,Central,West,Sri Lanka,5371-QQ,1.0,230
+LOC-0040,Zone-H,LUMBINI,EAST,Nepal,7859-YN,9.0,132
+LOC-0041,Zone-D,Barisal,west,bangladesh,6915-WD,23.0,66
+LOC-0042,Zone-J,BALOCHISTAN,Central,PAKISTAN,9249-LF,7.0,11
+LOC-0043,Zone-A,chittagong,North,Bangladesh,2513-TH,25.0,11
+LOC-0044,Zone-J,kpk,Central,PAKISTAN,2528-YA,18.0,230
+LOC-0045,Zone-H,BAGMATI,East,NEPAL,9296-BL,16.0,132
+LOC-0046,Zone-I,Southern,West,Sri Lanka,7828-KF,18.0,230
+LOC-0047,Zone-A,KHULNA,North,Bangladesh,,16.0,33
+LOC-0048,ZONE-B,barisal,West,Bangladesh,0507-IM,11.0,11
+LOC-0049,zone-g,maharashtra,South,india,6887-AR,21.0,66
+LOC-0050,ZONE-E,WEST BENGAL,Central,India,7677-KF,,400
+LOC-0051,Zone-D,Khulna,West,Bangladesh,9034-CR,11.0,230
+LOC-0052,Zone-D,BARISAL,West,Bangladesh,3842-XD,15.0,33
+LOC-0053,Zone-B,Barisal,South,Bangladesh,9788-HK,23.0,66
+LOC-0054,Zone-G,Maharashtra,South,India,1485-IW,16.0,400
+LOC-0055,Zone-H,LUMBINI,East,Nepal,0783-BG,17.0,11
+LOC-0056,ZONE-F,TRIPURA,North,India,3407-QW,18.0,33
+LOC-0057,Zone-I,Northern,West,Sri Lanka,1713-NZ,24.0,66
+LOC-0058,Zone-D,,West,Bangladesh,,24.0,66
+LOC-0059,Zone-C,Khulna,East,bangladesh,2330-KW,3.0,132
+LOC-0060,Zone-J,SINDH,CENTRAL,Pakistan,8498-KU,,230
+LOC-0061,Zone-E,tamil nadu,Central,India,4494-GR,,400
+LOC-0062,Zone-C,SYLHET,East,Bangladesh,1260-RP,23.0,66
+LOC-0063,zone-i,Western,West,Sri Lanka,2232-TU,3.0,66
+LOC-0064,Zone-A,Barisal,South,Bangladesh,3672-KO,13.0,230
+LOC-0065,Zone-E,Odisha,Central,India,4667-EO,,132
+LOC-0066,Zone-I,northern,West,Sri Lanka,1684-SX,25.0,66
+LOC-0067,Zone-H,Bagmati,East,nepal,7759-AX,1.0,230
+LOC-0068,Zone-I,Central,West,sri lanka,1751-YI,6.0,230
+LOC-0069,Zone-A,Khulna,North,Bangladesh,6363-FR,17.0,400
+LOC-0070,ZONE-F,Tripura,north,India,5458-KI,24.0,400
+LOC-0071,Zone-E,ASSAM,Central,India,9750-CG,4.0,33
+LOC-0072,Zone-I,CENTRAL,West,Sri Lanka,7012-CD,6.0,11
+LOC-0073,Zone-A,Chittagong,North,Bangladesh,0632-PT,7.0,230
+LOC-0074,Zone-E,bihar,Central,India,2415-QF,15.0,33
+LOC-0075,Zone-C,BARISAL,east,Bangladesh,5206-OT,4.0,11
+LOC-0076,Zone-C,Barisal,East,Bangladesh,3611-AN,2.0,400
+LOC-0077,Zone-A,Barisal,North,Bangladesh,7129-OH,14.0,33
+LOC-0078,Zone-A,Chittagong,North,Bangladesh,7005-HB,16.0,66
+LOC-0079,Zone-E,West  Bengal,central,India,2713-YF,6.0,33
+LOC-0080,Zone-A,dhaka,North,Bangladesh,1155-TI,21.0,66
+LOC-0081,Zone-E,Assam,central,India,6221-HK,17.0,230
+LOC-0082,Zone-D,khulna,West,Bangladesh,0927-WU,16.0,11
+LOC-0083,Zone-H,Koshi,East,Nepal,3269-RC,5.0,33
+LOC-0084,Zone-F,Tripura,North,India,,24.0,230
+LOC-0085,Zone-C,,East,Bangladesh,9656-UY,18.0,230
+LOC-0086,Zone-A,Dhaka,North,Bangladesh,2341-PJ,14.0,400
+LOC-0087,Zone-F,bihar,North,India,9994-XS,13.0,132
+LOC-0088,Zone-A,sylhet,North,Bangladesh,0438-MG,1.0,66
+LOC-0089,ZONE-D,Khulna,West,Bangladesh,3640-YY,,230
+LOC-0090,Zone-C,Sylhet,East,Bangladesh,3761-PF,4.0,230
+LOC-0091,Zone-I,Northern,North,SRI LANKA,9180-XU,14.0,230
+LOC-0092,zone-d,Chittagong,West,Bangladesh,2696-XI,10.0,66
+LOC-0093,Zone-A,rangpur,North,Bangladesh,2710-LE,24.0,400
+LOC-0094,Zone-C,Rangpur,East,Bangladesh,0430-DY,22.0,230
+LOC-0095,Zone-G,Tamil Nadu,SOUTH,India,6848-XA,9.0,400
+LOC-0096,Zone-A,Chittagong,Central,Bangladesh,,17.0,132
+LOC-0097,Zone-E,west bengal,Central,india,2414-FG,11.0,33
+LOC-0098,ZONE-J,balochistan,Central,Pakistan,3285-ZL,20.0,33
+LOC-0099,Zone-I,Southern,West,Sri Lanka,1463-DP,12.0,11
+LOC-0100,Zone-B,Rajshahi,South,Bangladesh,,,33
+LOC-0048,ZONE-B,barisal,West,Bangladesh,0507-IM,,11
+LOC-0069,Zone-A,Khulna,North,Bangladesh,6363-FR,17.0,400
+LOC-0026,Zone-B,KHULNA,South,Bangladesh,9375-ZD,16.0,66

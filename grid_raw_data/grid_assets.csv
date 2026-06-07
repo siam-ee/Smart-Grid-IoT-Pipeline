@@ -1,0 +1,1031 @@
+asset_id,asset_name,asset_type,manufacturer,installation_date,operational_status,rated_capacity_kva,last_inspection
+ASSET-00001,Transformer 10V,Transformer,Schneider Electric,2017-10-11,Decommissioned,,
+ASSET-00002,Substation 43O,Switchgear,Toshiba,22-Jul-2007,Active,505.11,2023-06-16
+ASSET-00003,Circuit Breaker 21R,Substation,GE Grid,03/03/2008,Maintenance,4695.6,2022-05-01
+ASSET-00004,Switchgear 81L,Substation,GE Grid,05-Jun-2021,Standby,3300.2,03/07/2024
+ASSET-00005,Switchgear 60B,Power Meter,Eaton,01/21/2006,Active,,
+ASSET-00006,Inverter 13O,Switchgear,Schneider Electric,13-Aug-2010,Maintenance,4754.92,2023-08-05
+ASSET-00007,Transformer 89B,Inverter,,2019-10-11,Standby,3208.51,13-May-2021
+ASSET-00008,Transformer 83T,Switchgear,Siemens,2006-10-28,,3554.97,21-Mar-2022
+ASSET-00009,Capacitor Bank 86O,Transformer,Mitsubishi Electric,2016-04-07,,643.89,
+ASSET-00010,Substation 79R,Switchgear,Mitsubishi Electric,06/20/2011,Maintenance,4289.38,31-Jul-2023
+ASSET-00011,Substation 02S,Switchgear,,10-Jan-2014,,693.04,10/12/2022
+ASSET-00012,Transformer 65R,Switchgear,Mitsubishi Electric,07/31/2014,Offline,3299.15,2020-03-25
+ASSET-00013,Switchgear 23W,Power Meter,GE Grid,2013-01-31,Offline,4504.49,24-Jul-2021
+ASSET-00014,Switchgear 51F,Inverter,Eaton,09/09/2006,Active,2852.04,09-Oct-2023
+ASSET-00015,Substation 61W,Substation,GE Grid,2021-09-15,Decommissioned,4837.47,2021-02-26
+ASSET-00016,Switchgear 59Q,Circuit Breaker,Hitachi Energy,11/09/2006,Decommissioned,4485.21,2023-05-29
+ASSET-00017,Capacitor Bank 07I,Inverter,ABB,02/17/2005,Standby,3493.49,08/07/2022
+ASSET-00018,Switchgear 16F,Inverter,Toshiba,12/26/2007,,1304.01,
+ASSET-00019,Rectifier 84O,Circuit Breaker,Hitachi Energy,2021-05-06,Standby,2361.43,2021-05-05
+ASSET-00020,Circuit Breaker 95K,Inverter,ABB,2008-04-20,Active,4684.1,
+ASSET-00021,Substation 31C,Transformer,GE Grid,2012-01-16,Offline,,08-Feb-2021
+ASSET-00022,Inverter 34F,Substation,Siemens,2014-12-06,Decommissioned,,06/28/2023
+ASSET-00023,Capacitor Bank 31Y,Inverter,Eaton,2021-02-11,Maintenance,1418.1,11/03/2023
+ASSET-00024,Power Meter 47O,Substation,Mitsubishi Electric,06/30/2015,,2163.57,02/18/2021
+ASSET-00025,Circuit Breaker 52X,Power Meter,Siemens,01/09/2021,Offline,4521.79,22-Jun-2021
+ASSET-00026,Inverter 53Q,Switchgear,ABB,2014-01-07,Offline,3860.91,10/14/2022
+ASSET-00027,Switchgear 41M,Power Meter,GE Grid,2018-03-10,Maintenance,,2021-09-09
+ASSET-00028,Power Meter 28U,Substation,GE Grid,08/16/2017,,851.73,07/11/2023
+ASSET-00029,Transformer 32D,Inverter,Toshiba,2017-07-27,Decommissioned,416.29,07/19/2021
+ASSET-00030,Transformer 64O,Circuit Breaker,,2020-03-02,Standby,3896.67,18-Mar-2023
+ASSET-00031,Capacitor Bank 83R,Substation,Hitachi Energy,12/17/2013,Active,1944.86,2021-11-28
+ASSET-00032,Transformer 50O,Inverter,Eaton,10/28/2020,Standby,1696.64,12-Mar-2020
+ASSET-00033,Power Meter 05Z,Capacitor Bank,,09/12/2012,,347.29,2021-12-11
+ASSET-00034,Power Meter 41N,Transformer,GE Grid,2007-02-06,Maintenance,4780.25,2023-12-07
+ASSET-00035,Circuit Breaker 95N,Transformer,GE Grid,2008-04-16,Active,1360.09,24-Mar-2022
+ASSET-00036,Substation 76P,Rectifier,ABB,12-Sep-2016,Decommissioned,2230.85,2021-06-08
+ASSET-00037,Rectifier 72Q,Rectifier,Toshiba,01-Feb-2019,Standby,2484.02,30-May-2023
+ASSET-00038,Transformer 23V,Power Meter,,28-Sep-2012,,4646.5,25-Aug-2023
+ASSET-00039,Capacitor Bank 88Q,Transformer,GE Grid,01/28/2007,Offline,3070.99,2022-03-19
+ASSET-00040,Transformer 96L,Rectifier,Mitsubishi Electric,10/13/2022,Offline,933.29,10/03/2020
+ASSET-00041,Circuit Breaker 65O,Switchgear,GE Grid,26-Feb-2021,Decommissioned,2485.68,12-Jun-2021
+ASSET-00042,Power Meter 28F,Substation,Hitachi Energy,01/07/2013,Standby,762.17,2020-12-30
+ASSET-00043,Switchgear 10H,Circuit Breaker,,2015-03-04,Offline,3855.1,
+ASSET-00044,Transformer 22Y,Rectifier,Mitsubishi Electric,08-Jun-2018,Decommissioned,1131.01,
+ASSET-00045,Substation 69E,Substation,Toshiba,08-Mar-2006,Decommissioned,3234.52,2024-03-15
+ASSET-00046,Switchgear 66M,Substation,Hitachi Energy,02-Aug-2022,Standby,4567.42,28-Nov-2021
+ASSET-00047,Circuit Breaker 78Q,Rectifier,Eaton,2010-01-07,Offline,3591.23,2021-09-23
+ASSET-00048,Transformer 80R,Capacitor Bank,Eaton,2020-04-12,Standby,561.27,04/07/2022
+ASSET-00049,Switchgear 18W,Capacitor Bank,Hitachi Energy,2010-09-09,Standby,410.95,03/15/2024
+ASSET-00050,Transformer 45H,Transformer,Toshiba,2011-07-24,,2878.16,02/08/2021
+ASSET-00051,Capacitor Bank 46K,Rectifier,Toshiba,06/15/2006,Offline,1290.45,03-Oct-2021
+ASSET-00052,Circuit Breaker 70U,Rectifier,ABB,01-Sep-2007,Offline,2257.12,
+ASSET-00053,Rectifier 48W,Transformer,Toshiba,2019-10-25,Active,4487.74,08/11/2021
+ASSET-00054,Power Meter 28G,Transformer,Hitachi Energy,12-Jan-2010,Maintenance,786.83,07/14/2021
+ASSET-00055,Inverter 48M,Power Meter,GE Grid,10/10/2013,Decommissioned,3219.66,2021-03-29
+ASSET-00056,Power Meter 32X,Inverter,Hitachi Energy,2007-04-13,Maintenance,4667.82,06/20/2022
+ASSET-00057,Power Meter 28X,Transformer,,17-Mar-2018,Standby,3339.8,01-Jan-2022
+ASSET-00058,Switchgear 80M,Inverter,Mitsubishi Electric,10-Jul-2018,Active,1368.86,2023-11-02
+ASSET-00059,Circuit Breaker 57B,Circuit Breaker,,02/05/2016,Active,,22-Feb-2023
+ASSET-00060,Transformer 15Z,Power Meter,GE Grid,09/07/2022,Decommissioned,4527.86,2023-11-24
+ASSET-00061,Inverter 43D,Capacitor Bank,Schneider Electric,03-Jun-2005,Decommissioned,2894.47,02/02/2020
+ASSET-00062,Switchgear 39F,Circuit Breaker,Siemens,10/13/2022,Maintenance,2601.15,02/17/2021
+ASSET-00063,Inverter 17E,Rectifier,Eaton,10/30/2008,Maintenance,4702.56,20-May-2023
+ASSET-00064,Rectifier 82I,Capacitor Bank,Mitsubishi Electric,2010-02-03,Offline,2478.86,21-Oct-2021
+ASSET-00065,Capacitor Bank 78K,Transformer,Eaton,2008-05-30,Maintenance,2208.49,06-Apr-2023
+ASSET-00066,Circuit Breaker 48M,Transformer,Schneider Electric,06/09/2008,Maintenance,4228.04,08-Aug-2023
+ASSET-00067,Switchgear 63I,Switchgear,GE Grid,09/13/2016,Standby,3915.64,2022-03-07
+ASSET-00068,Power Meter 34Z,Capacitor Bank,Hitachi Energy,12/27/2013,,3937.64,23-Oct-2020
+ASSET-00069,Substation 57H,Rectifier,,10-Jul-2021,Maintenance,2723.64,2020-07-01
+ASSET-00070,Switchgear 71P,Switchgear,Mitsubishi Electric,2021-02-04,Offline,66.37,2022-10-31
+ASSET-00071,Substation 31V,Capacitor Bank,GE Grid,11/11/2010,Maintenance,4773.07,
+ASSET-00072,Power Meter 09J,Power Meter,Toshiba,2018-09-17,,,2020-05-21
+ASSET-00073,Capacitor Bank 39O,Rectifier,,2018-09-02,Decommissioned,2436.23,27-Feb-2022
+ASSET-00074,Circuit Breaker 01T,Capacitor Bank,Eaton,06/20/2018,Standby,2857.86,03/29/2023
+ASSET-00075,Transformer 03E,Capacitor Bank,Toshiba,2013-01-31,,4678.46,11-May-2023
+ASSET-00076,Switchgear 05E,Transformer,Toshiba,03/03/2021,Decommissioned,1826.65,2023-02-26
+ASSET-00077,Power Meter 83R,Power Meter,Toshiba,2017-09-03,Active,,07-May-2020
+ASSET-00078,Switchgear 73I,Capacitor Bank,,06/30/2016,,2033.04,07/11/2021
+ASSET-00079,Rectifier 29K,Power Meter,Hitachi Energy,08/01/2015,Offline,3179.75,11-Jun-2021
+ASSET-00080,Capacitor Bank 73Y,Circuit Breaker,Schneider Electric,23-Sep-2021,Maintenance,4796.18,03/11/2024
+ASSET-00081,Rectifier 76M,Power Meter,Schneider Electric,2008-05-05,Offline,498.8,2023-12-25
+ASSET-00082,Inverter 11Q,Inverter,Toshiba,07/29/2009,Active,2696.4,10/05/2020
+ASSET-00083,Circuit Breaker 65B,Rectifier,Schneider Electric,01/29/2020,Active,4806.58,2023-09-07
+ASSET-00084,Inverter 67U,Transformer,,03-Mar-2014,Active,448.26,2022-03-20
+ASSET-00085,Switchgear 01D,Transformer,Siemens,08-Mar-2019,,2325.21,2022-08-31
+ASSET-00086,Circuit Breaker 65Z,Transformer,ABB,2008-01-15,Standby,3844.22,02/01/2021
+ASSET-00087,Capacitor Bank 13M,Transformer,Siemens,2020-01-12,Offline,3256.57,
+ASSET-00088,Capacitor Bank 38C,Capacitor Bank,Siemens,09-Nov-2018,Maintenance,924.26,01/25/2023
+ASSET-00089,Power Meter 26L,Transformer,Mitsubishi Electric,26-Jun-2021,Active,244.69,05/29/2022
+ASSET-00090,Switchgear 47P,Power Meter,Schneider Electric,2017-09-21,Maintenance,1951.61,30-Mar-2022
+ASSET-00091,Inverter 17Z,Inverter,GE Grid,2022-07-14,Active,995.47,08/30/2022
+ASSET-00092,Rectifier 81D,Substation,ABB,03/27/2007,Maintenance,3494.62,05/27/2021
+ASSET-00093,Transformer 80F,Power Meter,Schneider Electric,03/31/2022,Decommissioned,4487.48,2024-03-06
+ASSET-00094,Substation 32A,Transformer,Siemens,13-Aug-2009,Decommissioned,3171.55,2023-09-29
+ASSET-00095,Transformer 77N,Capacitor Bank,GE Grid,2005-12-26,Active,,2021-08-09
+ASSET-00096,Inverter 60K,Power Meter,Toshiba,2011-07-24,Maintenance,470.07,2020-06-18
+ASSET-00097,Inverter 60Y,Capacitor Bank,Hitachi Energy,2006-12-18,Offline,3182.32,
+ASSET-00098,Capacitor Bank 47S,Substation,Siemens,02/15/2006,Standby,3689.85,01/01/2024
+ASSET-00099,Transformer 68Q,Circuit Breaker,,09/21/2006,Offline,742.72,23-May-2021
+ASSET-00100,Capacitor Bank 72M,Circuit Breaker,,10/11/2011,Offline,1005.81,12/22/2023
+ASSET-00101,Capacitor Bank 43D,Power Meter,,07/14/2017,Standby,3612.71,12/26/2020
+ASSET-00102,Rectifier 98D,Transformer,Siemens,03/10/2022,Standby,2985.08,05/06/2020
+ASSET-00103,Circuit Breaker 50D,Switchgear,Mitsubishi Electric,20-Mar-2009,Maintenance,2471.7,
+ASSET-00104,Substation 97G,Inverter,Siemens,2006-01-15,Standby,361.81,02/16/2024
+ASSET-00105,Transformer 82D,Rectifier,Siemens,09/03/2017,Decommissioned,2725.73,2024-03-11
+ASSET-00106,Circuit Breaker 81L,Switchgear,Eaton,2020-03-06,Standby,1573.27,
+ASSET-00107,Power Meter 19E,Transformer,Eaton,23-Feb-2021,Offline,2693.0,2022-12-22
+ASSET-00108,Transformer 36H,Power Meter,Siemens,11/25/2016,Active,4179.54,09/24/2021
+ASSET-00109,Circuit Breaker 93L,Power Meter,Mitsubishi Electric,07/26/2010,,2274.07,2021-07-15
+ASSET-00110,Capacitor Bank 90N,Transformer,,01/29/2008,Standby,4979.38,04/29/2024
+ASSET-00111,Inverter 16Q,Circuit Breaker,ABB,12/08/2005,Standby,233.36,21-Oct-2021
+ASSET-00112,Rectifier 99H,Switchgear,ABB,2006-09-10,Active,,13-Jan-2020
+ASSET-00113,Substation 54N,Capacitor Bank,Schneider Electric,2012-04-17,Maintenance,3949.5,07/15/2021
+ASSET-00114,Circuit Breaker 53Q,Substation,GE Grid,29-Aug-2012,Offline,261.93,2020-08-26
+ASSET-00115,Inverter 62Q,Circuit Breaker,GE Grid,01/14/2012,Active,635.03,27-Mar-2024
+ASSET-00116,Transformer 47U,Substation,Eaton,08-Dec-2018,Maintenance,4045.16,10/19/2020
+ASSET-00117,Circuit Breaker 10D,Inverter,Hitachi Energy,07-Sep-2005,Offline,3353.22,03/21/2020
+ASSET-00118,Switchgear 99G,Circuit Breaker,Eaton,04/21/2005,Standby,2318.93,01/14/2021
+ASSET-00119,Inverter 18N,Circuit Breaker,Mitsubishi Electric,03-Jul-2009,Maintenance,3406.49,06-Mar-2023
+ASSET-00120,Power Meter 84I,Power Meter,ABB,23-Nov-2010,Active,4377.56,11/25/2020
+ASSET-00121,Inverter 51P,Power Meter,Hitachi Energy,2005-04-16,Decommissioned,787.32,2021-04-22
+ASSET-00122,Substation 54K,Substation,Mitsubishi Electric,03-Aug-2013,Active,2917.76,09/08/2020
+ASSET-00123,Power Meter 78T,Inverter,Toshiba,25-May-2015,Active,,01/30/2024
+ASSET-00124,Rectifier 49Z,Inverter,GE Grid,05/16/2014,Decommissioned,232.54,16-Apr-2022
+ASSET-00125,Substation 80Q,Capacitor Bank,GE Grid,10/23/2017,Maintenance,750.87,01/19/2020
+ASSET-00126,Transformer 84Q,Transformer,Eaton,08/14/2020,Maintenance,3286.47,16-May-2020
+ASSET-00127,Power Meter 12Q,Inverter,ABB,06/04/2012,Active,2382.54,11/08/2023
+ASSET-00128,Circuit Breaker 11V,Substation,Siemens,13-Apr-2015,,4594.19,2021-02-05
+ASSET-00129,Switchgear 82R,Transformer,,19-Sep-2022,Maintenance,276.72,31-May-2020
+ASSET-00130,Substation 49N,Switchgear,Mitsubishi Electric,07-Jul-2018,Decommissioned,3521.42,
+ASSET-00131,Switchgear 53R,Capacitor Bank,Mitsubishi Electric,2008-06-25,Offline,696.16,21-Jun-2020
+ASSET-00132,Transformer 48F,Capacitor Bank,Mitsubishi Electric,28-May-2022,Decommissioned,902.63,07-Aug-2020
+ASSET-00133,Transformer 40F,Rectifier,Toshiba,25-Sep-2017,,297.29,2023-03-30
+ASSET-00134,Rectifier 64C,Power Meter,Siemens,08/14/2014,,1571.32,05/24/2023
+ASSET-00135,Transformer 05X,Inverter,Siemens,09/05/2008,Maintenance,3978.8,2021-07-07
+ASSET-00136,Inverter 24K,Power Meter,Schneider Electric,03/05/2007,Decommissioned,2308.11,2023-05-24
+ASSET-00137,Inverter 78T,Circuit Breaker,ABB,30-May-2014,Standby,894.91,2020-03-04
+ASSET-00138,Rectifier 68A,Power Meter,Toshiba,01/24/2016,Standby,2975.66,05/21/2021
+ASSET-00139,Inverter 11S,Transformer,Mitsubishi Electric,20-Nov-2013,,4098.11,
+ASSET-00140,Circuit Breaker 28C,Substation,Hitachi Energy,2015-03-03,Offline,576.34,2021-04-23
+ASSET-00141,Capacitor Bank 59J,Inverter,ABB,07-Feb-2010,Offline,2510.86,07/16/2022
+ASSET-00142,Switchgear 26I,Inverter,Siemens,2013-03-06,Standby,4005.92,05-Sep-2023
+ASSET-00143,Switchgear 04X,Substation,GE Grid,01-Oct-2018,Decommissioned,1141.83,21-Aug-2022
+ASSET-00144,Circuit Breaker 05N,Transformer,GE Grid,16-Nov-2015,,,02/11/2021
+ASSET-00145,Capacitor Bank 31W,Circuit Breaker,Toshiba,05-Oct-2009,Active,2159.75,10/25/2020
+ASSET-00146,Power Meter 86N,Rectifier,,13-Nov-2005,Active,4067.03,2024-05-11
+ASSET-00147,Rectifier 23K,Capacitor Bank,Siemens,12/04/2021,Offline,4911.85,03/01/2024
+ASSET-00148,Rectifier 26B,Rectifier,ABB,10/30/2013,Standby,3408.07,
+ASSET-00149,Transformer 25Y,Rectifier,,10/08/2018,Maintenance,1654.96,14-Apr-2022
+ASSET-00150,Switchgear 63R,Capacitor Bank,Siemens,15-Mar-2006,Maintenance,4880.47,2023-08-07
+ASSET-00151,Switchgear 21Y,Circuit Breaker,Schneider Electric,06/19/2011,Decommissioned,2901.04,08/05/2023
+ASSET-00152,Transformer 07O,Switchgear,Hitachi Energy,26-Jul-2012,Decommissioned,729.78,08/01/2021
+ASSET-00153,Power Meter 37W,Transformer,Siemens,10-Mar-2021,Offline,,2023-08-16
+ASSET-00154,Substation 43O,Power Meter,GE Grid,14-Mar-2017,Active,3975.85,05-May-2020
+ASSET-00155,Switchgear 03Z,Capacitor Bank,Schneider Electric,2015-03-20,Maintenance,3832.93,
+ASSET-00156,Switchgear 54E,Transformer,Mitsubishi Electric,03/02/2011,Maintenance,2985.77,27-Nov-2021
+ASSET-00157,Substation 45P,Circuit Breaker,ABB,04/27/2008,Maintenance,1710.74,04/26/2021
+ASSET-00158,Transformer 86R,Rectifier,Eaton,10-May-2009,Maintenance,647.69,
+ASSET-00159,Substation 85B,Circuit Breaker,Schneider Electric,20-Oct-2013,Offline,749.12,2024-06-18
+ASSET-00160,Switchgear 14L,Substation,GE Grid,26-Mar-2011,Standby,2105.01,06/22/2022
+ASSET-00161,Transformer 94C,Switchgear,Mitsubishi Electric,03-Jun-2016,Maintenance,3496.66,
+ASSET-00162,Substation 19B,Capacitor Bank,Hitachi Energy,2008-01-15,Active,2789.37,01/23/2024
+ASSET-00163,Power Meter 55B,Substation,Mitsubishi Electric,2017-02-02,Maintenance,,2021-04-06
+ASSET-00164,Transformer 98H,Substation,Schneider Electric,06/14/2015,Decommissioned,4632.09,2022-07-22
+ASSET-00165,Switchgear 69M,Switchgear,,04/10/2016,Active,,
+ASSET-00166,Circuit Breaker 40T,Circuit Breaker,Hitachi Energy,13-Nov-2013,Standby,544.84,07-Jul-2022
+ASSET-00167,Rectifier 60H,Switchgear,Siemens,01/03/2015,Maintenance,4244.47,28-May-2020
+ASSET-00168,Switchgear 83X,Inverter,ABB,01/03/2009,Offline,3081.59,2020-08-25
+ASSET-00169,Inverter 61Q,Circuit Breaker,,30-Oct-2006,Offline,3899.43,2024-05-14
+ASSET-00170,Rectifier 59U,Circuit Breaker,GE Grid,06/05/2007,Maintenance,127.37,05/05/2024
+ASSET-00171,Switchgear 14G,Power Meter,ABB,15-Aug-2011,Decommissioned,2460.49,2023-07-07
+ASSET-00172,Rectifier 46U,Transformer,,29-Jan-2009,Offline,,
+ASSET-00173,Capacitor Bank 64J,Substation,Mitsubishi Electric,27-Dec-2017,Active,938.09,
+ASSET-00174,Switchgear 23A,Rectifier,Hitachi Energy,02/25/2015,,491.25,02-Mar-2022
+ASSET-00175,Transformer 62N,Capacitor Bank,Siemens,2006-11-03,Standby,3276.19,11-Sep-2020
+ASSET-00176,Transformer 94Z,Inverter,Eaton,2009-09-04,,4440.23,2020-02-20
+ASSET-00177,Capacitor Bank 80T,Inverter,Toshiba,08/29/2016,Offline,2110.3,2023-12-09
+ASSET-00178,Power Meter 43B,Capacitor Bank,Toshiba,2020-07-27,Decommissioned,4046.69,07/20/2021
+ASSET-00179,Capacitor Bank 99P,Switchgear,GE Grid,07-Oct-2015,Offline,,2020-05-20
+ASSET-00180,Capacitor Bank 57C,Power Meter,Hitachi Energy,2011-02-20,Standby,3477.17,17-Jul-2023
+ASSET-00181,Rectifier 73G,Transformer,Mitsubishi Electric,08/04/2021,Offline,1070.49,07/13/2022
+ASSET-00182,Substation 72Q,Capacitor Bank,Mitsubishi Electric,01/07/2011,,,14-Nov-2023
+ASSET-00183,Transformer 14G,Substation,Schneider Electric,2006-12-22,Maintenance,2639.28,29-Oct-2023
+ASSET-00184,Substation 95F,Capacitor Bank,Mitsubishi Electric,05/19/2020,Standby,2089.56,04/03/2022
+ASSET-00185,Capacitor Bank 34O,Substation,ABB,2012-02-16,Maintenance,4693.54,2021-08-04
+ASSET-00186,Power Meter 32B,Rectifier,Eaton,05/23/2010,Decommissioned,3072.16,2021-07-29
+ASSET-00187,Transformer 03E,Transformer,GE Grid,2007-12-31,Standby,,
+ASSET-00188,Switchgear 91D,Power Meter,ABB,04-Oct-2019,Offline,941.0,11/26/2020
+ASSET-00189,Switchgear 69M,Capacitor Bank,ABB,08/12/2019,Offline,2524.44,2020-02-25
+ASSET-00190,Switchgear 67Z,Capacitor Bank,Eaton,08/07/2019,Offline,4753.98,2023-05-12
+ASSET-00191,Rectifier 32P,Capacitor Bank,,2018-01-16,Standby,,2020-02-11
+ASSET-00192,Inverter 01X,Circuit Breaker,Mitsubishi Electric,14-Apr-2006,Standby,3923.79,01/22/2024
+ASSET-00193,Capacitor Bank 63L,Transformer,Schneider Electric,15-Oct-2011,Offline,1771.88,12-Jun-2023
+ASSET-00194,Inverter 87D,Capacitor Bank,Mitsubishi Electric,2017-09-11,Offline,72.62,02/21/2024
+ASSET-00195,Circuit Breaker 83H,Substation,Hitachi Energy,19-Dec-2015,Maintenance,1216.41,25-Jan-2023
+ASSET-00196,Rectifier 72Z,Power Meter,Hitachi Energy,2011-06-27,,631.66,05/12/2023
+ASSET-00197,Switchgear 78J,Inverter,ABB,21-Feb-2005,Offline,2674.49,2020-09-29
+ASSET-00198,Transformer 95W,Rectifier,ABB,2013-06-20,Decommissioned,523.64,2021-02-23
+ASSET-00199,Rectifier 79U,Power Meter,Siemens,09/19/2016,Offline,1841.41,2021-08-15
+ASSET-00200,Transformer 86J,Transformer,Eaton,2009-05-22,Standby,3817.58,19-Feb-2020
+ASSET-00201,Substation 72V,Capacitor Bank,Toshiba,19-Jan-2018,,2721.63,2021-08-07
+ASSET-00202,Substation 77Q,Transformer,,2015-06-02,Maintenance,1135.42,10/12/2021
+ASSET-00203,Transformer 34X,Switchgear,Eaton,2007-03-23,Active,3863.14,26-Mar-2021
+ASSET-00204,Switchgear 87O,Capacitor Bank,ABB,02/23/2015,Standby,3313.67,
+ASSET-00205,Inverter 34C,Capacitor Bank,Schneider Electric,07-Jul-2020,Standby,1418.31,2021-08-16
+ASSET-00206,Capacitor Bank 14P,Transformer,,14-Sep-2022,,1008.91,07/23/2022
+ASSET-00207,Rectifier 45U,Capacitor Bank,,11/01/2022,Offline,3993.23,04/05/2021
+ASSET-00208,Rectifier 81I,Circuit Breaker,Mitsubishi Electric,04-Oct-2019,,3441.96,2023-08-03
+ASSET-00209,Switchgear 23Y,Power Meter,,07/21/2009,Offline,4844.44,2020-12-27
+ASSET-00210,Capacitor Bank 23E,Switchgear,Mitsubishi Electric,09/05/2021,Active,2398.34,18-Apr-2021
+ASSET-00211,Substation 66V,Power Meter,ABB,2011-05-31,Maintenance,,10/15/2023
+ASSET-00212,Inverter 87A,Inverter,Siemens,2018-09-23,Decommissioned,3367.21,2024-01-04
+ASSET-00213,Capacitor Bank 03A,Transformer,ABB,2012-10-09,Decommissioned,263.42,28-Oct-2023
+ASSET-00214,Substation 69S,Transformer,Hitachi Energy,2009-06-19,Maintenance,3242.06,2022-01-23
+ASSET-00215,Capacitor Bank 09Y,Switchgear,ABB,30-Sep-2005,Decommissioned,1461.07,05-Jul-2022
+ASSET-00216,Circuit Breaker 70W,Power Meter,Hitachi Energy,2022-03-04,Maintenance,2201.62,2023-05-02
+ASSET-00217,Rectifier 46A,Power Meter,Mitsubishi Electric,03/11/2009,Offline,1704.76,2022-11-03
+ASSET-00218,Circuit Breaker 88Z,Inverter,Siemens,04/10/2006,,4035.51,
+ASSET-00219,Capacitor Bank 93F,Switchgear,Eaton,14-Sep-2013,Active,3804.12,09/03/2023
+ASSET-00220,Rectifier 34B,Transformer,Mitsubishi Electric,27-Aug-2006,Offline,,20-Mar-2024
+ASSET-00221,Inverter 70Y,Inverter,Mitsubishi Electric,20-Aug-2006,Offline,3715.06,2022-06-22
+ASSET-00222,Switchgear 56U,Circuit Breaker,ABB,05-Sep-2008,Active,4628.06,02/23/2024
+ASSET-00223,Circuit Breaker 27I,Switchgear,,2005-09-03,Standby,920.64,19-Feb-2024
+ASSET-00224,Switchgear 98B,Inverter,Schneider Electric,12/09/2008,,,2024-02-24
+ASSET-00225,Substation 69K,Inverter,Mitsubishi Electric,02/13/2020,Maintenance,2451.05,07-Jul-2020
+ASSET-00226,Substation 01P,Transformer,Schneider Electric,16-Mar-2009,Standby,624.52,02/29/2020
+ASSET-00227,Power Meter 62D,Inverter,Schneider Electric,08/07/2013,Standby,4480.64,08-Sep-2022
+ASSET-00228,Substation 20Q,Rectifier,Eaton,2010-03-18,,3620.95,07/16/2020
+ASSET-00229,Substation 65N,Rectifier,Eaton,04/26/2005,Offline,2983.9,
+ASSET-00230,Rectifier 75V,Rectifier,Eaton,28-Apr-2019,Standby,1663.56,12/29/2020
+ASSET-00231,Inverter 64W,Power Meter,Toshiba,08-Jun-2008,Offline,1033.82,12/13/2022
+ASSET-00232,Substation 64F,Power Meter,Schneider Electric,09/15/2022,,3400.42,2023-09-17
+ASSET-00233,Transformer 70V,Inverter,ABB,09/01/2009,Active,1662.14,05/16/2021
+ASSET-00234,Inverter 80W,Rectifier,Schneider Electric,27-Jul-2008,Maintenance,3905.93,08/20/2021
+ASSET-00235,Transformer 31X,Transformer,Mitsubishi Electric,01/03/2009,Active,,
+ASSET-00236,Transformer 00P,Rectifier,Eaton,2008-11-17,Decommissioned,,
+ASSET-00237,Switchgear 30N,Rectifier,Mitsubishi Electric,2021-12-08,Offline,3701.85,13-Nov-2021
+ASSET-00238,Capacitor Bank 23I,Circuit Breaker,,10/19/2011,Standby,,19-Nov-2022
+ASSET-00239,Transformer 71K,Circuit Breaker,Toshiba,2022-10-20,Standby,,2023-12-26
+ASSET-00240,Switchgear 37S,Substation,ABB,07-Mar-2017,Decommissioned,1142.28,30-Jun-2022
+ASSET-00241,Substation 45K,Power Meter,Hitachi Energy,12/11/2018,Maintenance,2381.4,04/27/2023
+ASSET-00242,Transformer 99V,Transformer,Eaton,2010-06-17,Offline,2447.82,01/24/2023
+ASSET-00243,Capacitor Bank 12T,Circuit Breaker,GE Grid,2021-11-21,Decommissioned,4457.92,18-May-2021
+ASSET-00244,Power Meter 19B,Rectifier,Toshiba,05/10/2021,Decommissioned,767.46,
+ASSET-00245,Circuit Breaker 49R,Rectifier,,2012-12-24,Decommissioned,4643.04,24-Sep-2020
+ASSET-00246,Switchgear 66T,Substation,Toshiba,08-Jun-2005,Offline,2302.2,
+ASSET-00247,Power Meter 31L,Substation,ABB,2008-01-12,Offline,,2021-06-22
+ASSET-00248,Switchgear 31S,Power Meter,Schneider Electric,2021-10-24,Offline,725.2,30-Apr-2021
+ASSET-00249,Circuit Breaker 49Z,Circuit Breaker,Eaton,25-Jan-2008,Offline,3613.12,2024-03-09
+ASSET-00250,Capacitor Bank 19Y,Transformer,Siemens,22-Jul-2007,Active,3178.5,07/16/2023
+ASSET-00251,Inverter 05I,Transformer,Mitsubishi Electric,06/12/2008,Decommissioned,4879.0,2022-08-01
+ASSET-00252,Circuit Breaker 65E,Capacitor Bank,Hitachi Energy,11/12/2012,Active,1050.94,12-Oct-2021
+ASSET-00253,Rectifier 85A,Rectifier,Mitsubishi Electric,01/27/2015,Maintenance,679.7,2020-05-26
+ASSET-00254,Power Meter 67G,Substation,Hitachi Energy,2020-10-18,Decommissioned,3476.44,
+ASSET-00255,Transformer 65O,Rectifier,Toshiba,2008-05-25,Offline,345.28,14-Jan-2023
+ASSET-00256,Substation 72B,Switchgear,Hitachi Energy,05/06/2006,Offline,725.68,2021-05-07
+ASSET-00257,Rectifier 28P,Power Meter,Mitsubishi Electric,04-Apr-2017,Offline,4265.67,
+ASSET-00258,Transformer 49Z,Rectifier,Schneider Electric,08/23/2015,Active,2319.97,07/16/2020
+ASSET-00259,Transformer 87D,Inverter,Eaton,2008-12-11,Offline,897.45,
+ASSET-00260,Switchgear 69R,Substation,,2006-07-25,Decommissioned,1750.7,
+ASSET-00261,Circuit Breaker 53F,Rectifier,GE Grid,16-Sep-2009,Standby,4437.72,11/27/2021
+ASSET-00262,Inverter 47P,Transformer,Toshiba,10/21/2010,Decommissioned,3038.0,03/12/2022
+ASSET-00263,Power Meter 79N,Power Meter,Hitachi Energy,03/02/2017,Maintenance,3958.26,2023-01-08
+ASSET-00264,Transformer 65B,Transformer,Schneider Electric,17-Feb-2014,Decommissioned,3208.1,2022-04-11
+ASSET-00265,Switchgear 75L,Inverter,Mitsubishi Electric,03/01/2008,Offline,3077.06,20-May-2024
+ASSET-00266,Power Meter 73W,Substation,Hitachi Energy,2016-08-30,,891.18,19-Nov-2020
+ASSET-00267,Circuit Breaker 45R,Switchgear,Eaton,11/15/2008,Decommissioned,4852.17,06/05/2020
+ASSET-00268,Inverter 94J,Rectifier,Toshiba,08/15/2018,Active,,
+ASSET-00269,Rectifier 08M,Rectifier,GE Grid,04/02/2014,Standby,478.05,24-Nov-2020
+ASSET-00270,Circuit Breaker 13U,Inverter,Hitachi Energy,04/10/2021,Decommissioned,,12-Nov-2020
+ASSET-00271,Substation 67J,Power Meter,Mitsubishi Electric,2010-09-04,Maintenance,2471.61,
+ASSET-00272,Circuit Breaker 37P,Power Meter,Eaton,05-Jul-2009,Decommissioned,,2020-11-23
+ASSET-00273,Transformer 77Y,Circuit Breaker,Mitsubishi Electric,2006-12-30,Standby,2978.33,
+ASSET-00274,Inverter 01S,Capacitor Bank,Hitachi Energy,07/12/2008,Standby,4193.1,2023-01-28
+ASSET-00275,Circuit Breaker 36S,Capacitor Bank,ABB,04-Jun-2021,Standby,1431.9,26-Jun-2022
+ASSET-00276,Transformer 34Q,Power Meter,GE Grid,2019-11-29,Standby,3663.59,03-Oct-2023
+ASSET-00277,Transformer 95E,Substation,Schneider Electric,12/03/2017,Standby,3694.09,28-Mar-2024
+ASSET-00278,Inverter 88W,Power Meter,Siemens,25-Dec-2005,Active,1270.94,2020-11-04
+ASSET-00279,Circuit Breaker 68V,Transformer,Toshiba,06/12/2009,Standby,1670.11,02/04/2023
+ASSET-00280,Circuit Breaker 57R,Power Meter,GE Grid,2021-08-11,Active,2918.36,2021-03-04
+ASSET-00281,Switchgear 44O,Transformer,Toshiba,12/30/2018,Decommissioned,4464.52,
+ASSET-00282,Power Meter 13U,Capacitor Bank,Eaton,2006-07-26,Decommissioned,,2023-07-15
+ASSET-00283,Switchgear 18W,Circuit Breaker,ABB,26-Nov-2013,Active,,02/01/2022
+ASSET-00284,Circuit Breaker 23N,Circuit Breaker,,2015-09-11,Offline,2889.82,11/26/2022
+ASSET-00285,Rectifier 74U,Inverter,Toshiba,10-Nov-2022,Standby,75.13,2024-04-18
+ASSET-00286,Circuit Breaker 98M,Power Meter,,15-Aug-2012,Standby,4901.91,09/21/2020
+ASSET-00287,Substation 41M,Transformer,Eaton,06-Jul-2016,Decommissioned,248.29,03-Mar-2023
+ASSET-00288,Transformer 43X,Inverter,GE Grid,19-Oct-2022,Active,2379.73,07/13/2023
+ASSET-00289,Capacitor Bank 24A,Power Meter,Eaton,03/29/2008,,3854.6,
+ASSET-00290,Circuit Breaker 82R,Circuit Breaker,Schneider Electric,06/17/2013,Decommissioned,,
+ASSET-00291,Substation 00J,Capacitor Bank,,06-Oct-2016,Standby,2679.05,03/04/2021
+ASSET-00292,Substation 42O,Inverter,,2018-02-05,Active,2422.38,07/08/2023
+ASSET-00293,Power Meter 71A,Transformer,ABB,2006-11-10,,4000.19,26-Nov-2023
+ASSET-00294,Inverter 94E,Circuit Breaker,Toshiba,05-May-2010,Maintenance,4115.39,2023-01-28
+ASSET-00295,Circuit Breaker 77V,Capacitor Bank,Toshiba,12/20/2020,,2289.58,2023-10-07
+ASSET-00296,Inverter 20Q,Power Meter,Mitsubishi Electric,2010-08-18,Decommissioned,1240.53,31-Jan-2020
+ASSET-00297,Rectifier 71E,Inverter,Mitsubishi Electric,09/23/2021,Maintenance,2814.51,2024-05-26
+ASSET-00298,Capacitor Bank 67E,Transformer,Siemens,03/13/2013,Maintenance,,09/20/2020
+ASSET-00299,Substation 90J,Capacitor Bank,Hitachi Energy,2014-06-19,,3672.34,09/05/2022
+ASSET-00300,Transformer 29T,Power Meter,,2022-04-01,Offline,4752.17,05/25/2021
+ASSET-00301,Transformer 13H,Substation,,11/19/2017,Decommissioned,,07/09/2020
+ASSET-00302,Inverter 86M,Power Meter,GE Grid,2012-12-30,Maintenance,1514.16,25-Apr-2020
+ASSET-00303,Substation 99O,Circuit Breaker,Hitachi Energy,08/15/2020,Standby,3255.82,13-Apr-2021
+ASSET-00304,Power Meter 86C,Inverter,Schneider Electric,2020-03-31,Active,499.11,28-Jun-2020
+ASSET-00305,Inverter 74L,Switchgear,Siemens,12/17/2021,Standby,2424.93,06/02/2024
+ASSET-00306,Capacitor Bank 64K,Power Meter,Mitsubishi Electric,2015-10-03,Offline,,07/26/2023
+ASSET-00307,Inverter 90N,Rectifier,Hitachi Energy,04-Dec-2021,Decommissioned,3531.36,03-Aug-2022
+ASSET-00308,Substation 13O,Switchgear,Mitsubishi Electric,2005-08-09,Decommissioned,4296.71,09/01/2022
+ASSET-00309,Circuit Breaker 34Q,Switchgear,ABB,09/23/2018,Active,3749.07,
+ASSET-00310,Power Meter 12P,Inverter,Siemens,22-Mar-2006,Standby,170.85,
+ASSET-00311,Substation 28E,Inverter,ABB,2005-01-03,,2301.46,01-Apr-2021
+ASSET-00312,Power Meter 20A,Transformer,,14-May-2015,,3870.58,06/08/2023
+ASSET-00313,Switchgear 79E,Circuit Breaker,,15-Jan-2012,Standby,4377.29,29-Sep-2021
+ASSET-00314,Switchgear 40O,Transformer,GE Grid,07/10/2020,Standby,2056.53,05-Oct-2023
+ASSET-00315,Transformer 44S,Substation,Toshiba,2017-05-13,Offline,3959.8,08-Dec-2022
+ASSET-00316,Power Meter 71R,Power Meter,Hitachi Energy,08/02/2012,Decommissioned,1883.58,2023-06-10
+ASSET-00317,Capacitor Bank 34Y,Inverter,Mitsubishi Electric,18-Apr-2016,Decommissioned,2348.26,2022-07-25
+ASSET-00318,Inverter 93B,Capacitor Bank,Toshiba,05-Feb-2021,Maintenance,3185.34,24-Apr-2020
+ASSET-00319,Switchgear 18O,Inverter,Schneider Electric,12-May-2017,Decommissioned,4308.89,11/05/2022
+ASSET-00320,Inverter 24J,Inverter,Hitachi Energy,2020-05-25,,399.96,
+ASSET-00321,Inverter 10K,Inverter,Siemens,25-Apr-2008,Offline,4472.5,2022-06-01
+ASSET-00322,Capacitor Bank 49V,Inverter,Toshiba,2012-07-18,Decommissioned,1697.89,15-Oct-2020
+ASSET-00323,Substation 94C,Rectifier,ABB,08/13/2016,,211.94,28-Aug-2022
+ASSET-00324,Inverter 17S,Substation,Eaton,08-Dec-2014,Offline,2158.22,24-Nov-2022
+ASSET-00325,Power Meter 46R,Capacitor Bank,Mitsubishi Electric,10/06/2022,Decommissioned,1385.46,2021-05-12
+ASSET-00326,Capacitor Bank 88F,Power Meter,ABB,2008-08-14,Active,4733.17,27-Mar-2020
+ASSET-00327,Switchgear 71M,Switchgear,ABB,08/03/2010,Maintenance,2735.05,2022-03-14
+ASSET-00328,Circuit Breaker 06V,Rectifier,Schneider Electric,12-Oct-2009,Maintenance,3982.67,02-Aug-2022
+ASSET-00329,Inverter 59Q,Circuit Breaker,Hitachi Energy,2018-12-04,Offline,3949.07,06-Aug-2023
+ASSET-00330,Transformer 01O,Rectifier,Eaton,27-Aug-2013,,450.75,09-Dec-2020
+ASSET-00331,Capacitor Bank 99B,Switchgear,Hitachi Energy,2011-09-01,Active,4410.19,07/05/2020
+ASSET-00332,Substation 49C,Switchgear,Toshiba,02/09/2009,Active,3692.02,18-Mar-2022
+ASSET-00333,Rectifier 27H,Circuit Breaker,,05/03/2012,Decommissioned,321.32,04/25/2024
+ASSET-00334,Switchgear 74L,Rectifier,Toshiba,27-Jun-2011,,4729.35,2021-01-19
+ASSET-00335,Switchgear 96O,Switchgear,,2016-07-01,Active,3389.53,01/22/2021
+ASSET-00336,Rectifier 71E,Power Meter,,2019-02-07,Standby,4445.49,14-Jul-2022
+ASSET-00337,Power Meter 56V,Rectifier,ABB,03/12/2009,Decommissioned,599.28,01/17/2020
+ASSET-00338,Circuit Breaker 51K,Rectifier,Toshiba,25-Jul-2020,Standby,,2022-11-19
+ASSET-00339,Switchgear 56S,Circuit Breaker,Toshiba,2022-02-26,Standby,3114.71,12/27/2021
+ASSET-00340,Switchgear 74Q,Capacitor Bank,,2021-12-22,Offline,1859.58,07/18/2022
+ASSET-00341,Substation 68C,Capacitor Bank,ABB,27-Aug-2006,Decommissioned,917.57,10-Mar-2021
+ASSET-00342,Switchgear 71U,Inverter,Eaton,23-Sep-2019,Standby,,19-Mar-2023
+ASSET-00343,Capacitor Bank 45H,Switchgear,Siemens,07-Jun-2021,Decommissioned,381.68,2022-02-08
+ASSET-00344,Power Meter 68A,Inverter,ABB,12-Jan-2011,Active,3561.22,15-Oct-2022
+ASSET-00345,Circuit Breaker 87A,Circuit Breaker,Siemens,29-Nov-2010,Offline,1063.33,08/21/2021
+ASSET-00346,Transformer 03H,Substation,Hitachi Energy,2009-05-15,Maintenance,4907.2,2023-11-12
+ASSET-00347,Circuit Breaker 59W,Rectifier,ABB,08-Mar-2018,Standby,1231.23,31-Mar-2021
+ASSET-00348,Power Meter 77W,Power Meter,,14-Dec-2015,Offline,612.11,08/15/2023
+ASSET-00349,Capacitor Bank 03R,Transformer,GE Grid,02/02/2018,Offline,2418.54,2020-09-11
+ASSET-00350,Power Meter 82S,Transformer,Schneider Electric,06/13/2013,Offline,4698.78,07/12/2020
+ASSET-00351,Substation 77H,Circuit Breaker,Schneider Electric,07/16/2018,Offline,2921.59,02/08/2021
+ASSET-00352,Transformer 09Z,Transformer,Hitachi Energy,01/04/2015,Active,4797.56,10/29/2021
+ASSET-00353,Circuit Breaker 32T,Inverter,Mitsubishi Electric,2009-07-16,Decommissioned,1088.48,08/30/2020
+ASSET-00354,Inverter 80J,Circuit Breaker,Toshiba,17-Jan-2019,Maintenance,,06/23/2024
+ASSET-00355,Circuit Breaker 61O,Rectifier,,06/07/2022,Maintenance,1165.91,05/31/2024
+ASSET-00356,Substation 17H,Inverter,Mitsubishi Electric,07-Sep-2015,Decommissioned,1795.92,30-Mar-2022
+ASSET-00357,Transformer 27T,Capacitor Bank,,2012-05-25,Maintenance,1373.42,29-Mar-2024
+ASSET-00358,Capacitor Bank 48T,Transformer,Schneider Electric,20-Feb-2012,Offline,,08/08/2023
+ASSET-00359,Power Meter 46E,Switchgear,Mitsubishi Electric,21-Nov-2014,Active,,29-Feb-2024
+ASSET-00360,Power Meter 73D,Rectifier,Mitsubishi Electric,01-Oct-2016,,363.68,2023-07-19
+ASSET-00361,Capacitor Bank 82Y,Power Meter,Siemens,07-Jul-2009,Offline,1758.87,24-Mar-2021
+ASSET-00362,Transformer 39G,Substation,GE Grid,19-Jan-2011,Active,,
+ASSET-00363,Capacitor Bank 21R,Capacitor Bank,Toshiba,21-Dec-2015,Standby,2657.08,2023-11-23
+ASSET-00364,Switchgear 65Y,Substation,Mitsubishi Electric,12/05/2008,Maintenance,657.41,13-May-2024
+ASSET-00365,Circuit Breaker 84A,Capacitor Bank,Mitsubishi Electric,06-May-2021,Active,3563.64,01-Jan-2021
+ASSET-00366,Substation 44L,Power Meter,Siemens,17-Mar-2019,Decommissioned,3407.63,10/22/2021
+ASSET-00367,Capacitor Bank 97J,Switchgear,GE Grid,09/24/2014,Decommissioned,2687.63,2024-01-10
+ASSET-00368,Substation 78E,Capacitor Bank,GE Grid,08-Jun-2005,Decommissioned,1496.71,02-May-2021
+ASSET-00369,Switchgear 55J,Transformer,Eaton,2008-08-16,Standby,3123.71,2023-02-21
+ASSET-00370,Power Meter 86D,Power Meter,,2017-12-17,Active,4009.52,2023-06-23
+ASSET-00371,Capacitor Bank 53S,Switchgear,,22-Oct-2006,Standby,4729.56,01/10/2021
+ASSET-00372,Transformer 39Y,Substation,,2006-12-05,Decommissioned,4053.54,2022-06-18
+ASSET-00373,Power Meter 36C,Power Meter,,2014-01-31,Offline,4707.34,
+ASSET-00374,Power Meter 57T,Transformer,Hitachi Energy,02-Oct-2014,Offline,374.86,12/31/2020
+ASSET-00375,Transformer 66Q,Power Meter,,2013-07-11,Standby,4464.92,08/05/2022
+ASSET-00376,Circuit Breaker 27C,Inverter,Toshiba,10-Feb-2007,Decommissioned,2316.48,07/31/2022
+ASSET-00377,Circuit Breaker 28L,Inverter,ABB,2015-01-16,Decommissioned,446.84,2024-02-18
+ASSET-00378,Capacitor Bank 51C,Substation,,02/06/2006,Decommissioned,4494.83,2021-03-19
+ASSET-00379,Power Meter 18D,Circuit Breaker,Toshiba,2020-05-26,Decommissioned,1477.44,2023-08-03
+ASSET-00380,Capacitor Bank 02A,Rectifier,Hitachi Energy,19-Aug-2012,Active,4785.3,08/06/2022
+ASSET-00381,Circuit Breaker 21E,Inverter,Mitsubishi Electric,2018-03-26,,591.36,2021-10-31
+ASSET-00382,Inverter 45N,Rectifier,Mitsubishi Electric,21-May-2022,Standby,1415.92,2024-02-27
+ASSET-00383,Switchgear 61V,Rectifier,ABB,15-Oct-2014,Active,3500.56,15-Jan-2021
+ASSET-00384,Capacitor Bank 86U,Substation,Hitachi Energy,08/07/2006,Offline,2506.83,
+ASSET-00385,Capacitor Bank 78C,Transformer,Hitachi Energy,03/10/2018,Standby,4381.22,05/18/2020
+ASSET-00386,Inverter 91P,Substation,Toshiba,22-Aug-2015,Maintenance,2627.4,03-Feb-2024
+ASSET-00387,Circuit Breaker 43V,Circuit Breaker,Schneider Electric,2006-10-31,Standby,3155.02,
+ASSET-00388,Capacitor Bank 16G,Switchgear,Eaton,2013-07-21,Standby,1501.19,11/06/2023
+ASSET-00389,Substation 17K,Inverter,ABB,2020-01-29,Offline,,03/18/2023
+ASSET-00390,Circuit Breaker 40C,Capacitor Bank,Schneider Electric,07-Jul-2017,Active,2730.1,2021-02-16
+ASSET-00391,Circuit Breaker 50S,Transformer,Hitachi Energy,08-Sep-2011,Offline,703.54,17-Apr-2024
+ASSET-00392,Switchgear 55B,Circuit Breaker,ABB,08/02/2011,Offline,1766.17,12/03/2023
+ASSET-00393,Capacitor Bank 23H,Switchgear,GE Grid,2020-04-09,Active,2247.11,
+ASSET-00394,Power Meter 69R,Circuit Breaker,Eaton,2007-07-15,Maintenance,3241.19,2022-10-07
+ASSET-00395,Rectifier 22L,Transformer,ABB,30-Nov-2010,Active,1493.01,06/26/2023
+ASSET-00396,Rectifier 19Y,Substation,Schneider Electric,2022-06-26,Offline,361.6,12/24/2021
+ASSET-00397,Rectifier 93F,Switchgear,Hitachi Energy,2017-11-01,Active,4365.38,
+ASSET-00398,Switchgear 92O,Capacitor Bank,Schneider Electric,08/01/2019,,1200.02,22-May-2020
+ASSET-00399,Rectifier 74D,Rectifier,Mitsubishi Electric,2013-12-28,,4739.87,08-Oct-2023
+ASSET-00400,Inverter 40Z,Transformer,Mitsubishi Electric,23-Jun-2010,Maintenance,3241.13,11-May-2022
+ASSET-00401,Transformer 74R,Transformer,,2013-09-05,,2087.87,2020-10-02
+ASSET-00402,Circuit Breaker 82E,Rectifier,Mitsubishi Electric,04/01/2016,Active,1746.82,18-Mar-2020
+ASSET-00403,Power Meter 75L,Substation,Mitsubishi Electric,2010-04-08,Active,3247.95,17-Aug-2022
+ASSET-00404,Transformer 46S,Switchgear,Schneider Electric,03/26/2010,Active,1665.22,19-Jan-2021
+ASSET-00405,Switchgear 47T,Inverter,Toshiba,25-Sep-2006,Decommissioned,2987.12,2020-09-21
+ASSET-00406,Circuit Breaker 36E,Circuit Breaker,Schneider Electric,04/01/2015,Offline,3499.47,
+ASSET-00407,Switchgear 13Y,Capacitor Bank,Schneider Electric,2017-03-09,Offline,4217.44,2024-06-09
+ASSET-00408,Switchgear 95K,Substation,,26-Oct-2015,Maintenance,,18-Jan-2024
+ASSET-00409,Inverter 44B,Power Meter,Eaton,2012-06-26,Standby,1555.21,2020-02-27
+ASSET-00410,Substation 64A,Switchgear,,2022-09-18,Standby,703.17,2021-07-12
+ASSET-00411,Substation 90M,Capacitor Bank,Schneider Electric,2022-03-10,Standby,3957.27,2022-05-04
+ASSET-00412,Switchgear 74X,Inverter,Hitachi Energy,26-Feb-2019,Standby,900.1,
+ASSET-00413,Rectifier 39Z,Transformer,Toshiba,2018-09-23,Offline,1337.04,2023-10-12
+ASSET-00414,Transformer 53O,Power Meter,Siemens,2016-11-21,,2447.0,09/22/2022
+ASSET-00415,Rectifier 39Q,Transformer,Hitachi Energy,05-Apr-2012,Standby,4855.08,05/19/2020
+ASSET-00416,Capacitor Bank 21O,Substation,Siemens,04/17/2016,Maintenance,3860.26,03/13/2020
+ASSET-00417,Switchgear 04Y,Capacitor Bank,Toshiba,04/11/2017,Active,284.23,2023-09-19
+ASSET-00418,Capacitor Bank 70L,Rectifier,Schneider Electric,07-Jun-2012,Active,1797.95,2023-07-13
+ASSET-00419,Rectifier 52F,Substation,GE Grid,27-Feb-2021,Maintenance,2306.84,06/28/2024
+ASSET-00420,Capacitor Bank 45V,Capacitor Bank,Mitsubishi Electric,2005-04-20,,873.5,04/01/2023
+ASSET-00421,Switchgear 62M,Power Meter,Toshiba,10/10/2016,Maintenance,4624.45,2020-10-09
+ASSET-00422,Inverter 28X,Circuit Breaker,Mitsubishi Electric,06-Mar-2013,,3573.47,04-Nov-2020
+ASSET-00423,Substation 88R,Substation,,2013-04-19,Active,1461.97,06/06/2021
+ASSET-00424,Transformer 24E,Power Meter,Mitsubishi Electric,12/03/2015,Decommissioned,4867.37,2021-03-23
+ASSET-00425,Capacitor Bank 45Z,Transformer,,11/09/2008,Standby,4204.69,
+ASSET-00426,Switchgear 17E,Power Meter,Toshiba,24-Sep-2013,Active,3479.65,04/24/2021
+ASSET-00427,Inverter 23R,Switchgear,Schneider Electric,2014-08-16,,3348.46,19-Jun-2023
+ASSET-00428,Rectifier 68X,Transformer,ABB,08/03/2022,Decommissioned,809.75,2021-06-09
+ASSET-00429,Substation 16A,Power Meter,Siemens,02-Jul-2022,,1227.63,2022-10-07
+ASSET-00430,Switchgear 48H,Inverter,GE Grid,02/29/2020,Active,253.7,25-Mar-2020
+ASSET-00431,Transformer 75R,Substation,Eaton,06/29/2006,Maintenance,1617.3,06/30/2020
+ASSET-00432,Rectifier 49Y,Power Meter,Siemens,07/21/2011,Maintenance,676.04,2023-04-26
+ASSET-00433,Inverter 51R,Power Meter,Eaton,2022-06-27,Standby,1339.02,
+ASSET-00434,Rectifier 37B,Inverter,,2008-04-07,,963.26,07/06/2023
+ASSET-00435,Power Meter 98U,Rectifier,,02-Apr-2005,Standby,2834.31,03/12/2022
+ASSET-00436,Rectifier 93P,Rectifier,Schneider Electric,2007-03-25,Offline,221.71,
+ASSET-00437,Capacitor Bank 17S,Inverter,,03-Apr-2012,Offline,1618.87,2021-09-21
+ASSET-00438,Rectifier 46H,Inverter,Toshiba,2019-06-08,Standby,1752.04,01/04/2022
+ASSET-00439,Inverter 20C,Transformer,ABB,30-Dec-2011,Active,1895.93,29-Apr-2024
+ASSET-00440,Rectifier 47H,Rectifier,,23-Oct-2019,Active,2722.34,2023-04-11
+ASSET-00441,Rectifier 13I,Substation,,16-Jun-2007,Standby,854.86,2022-04-16
+ASSET-00442,Circuit Breaker 26D,Circuit Breaker,Hitachi Energy,2010-03-26,Standby,1542.72,09/16/2022
+ASSET-00443,Switchgear 58A,Switchgear,Siemens,17-Aug-2020,Active,4606.15,2023-06-18
+ASSET-00444,Circuit Breaker 92A,Substation,Toshiba,2016-04-15,Decommissioned,2052.58,2024-02-13
+ASSET-00445,Rectifier 17N,Switchgear,GE Grid,2007-12-24,Standby,2522.11,20-Jun-2023
+ASSET-00446,Switchgear 64C,Substation,Mitsubishi Electric,2006-11-06,Maintenance,,2021-12-27
+ASSET-00447,Circuit Breaker 53C,Power Meter,ABB,28-Jul-2013,Decommissioned,2317.3,16-Apr-2022
+ASSET-00448,Rectifier 73X,Circuit Breaker,GE Grid,26-May-2007,Standby,1635.08,2020-11-11
+ASSET-00449,Transformer 15I,Capacitor Bank,Eaton,09/30/2012,Maintenance,71.26,01/25/2021
+ASSET-00450,Circuit Breaker 50Z,Rectifier,,11/14/2018,,3705.55,06/17/2023
+ASSET-00451,Switchgear 43H,Circuit Breaker,Toshiba,08-May-2020,Standby,,17-Sep-2020
+ASSET-00452,Circuit Breaker 71Q,Substation,Eaton,10/06/2018,Standby,1689.84,2024-04-03
+ASSET-00453,Power Meter 39B,Switchgear,Hitachi Energy,2015-10-08,Standby,3541.98,03/18/2021
+ASSET-00454,Power Meter 05P,Circuit Breaker,ABB,03-Apr-2018,Maintenance,2395.86,
+ASSET-00455,Transformer 29N,Power Meter,Toshiba,10-Jan-2009,Offline,1484.64,09-Aug-2023
+ASSET-00456,Inverter 18N,Substation,ABB,15-Mar-2005,Standby,4722.85,2023-11-04
+ASSET-00457,Inverter 93O,Power Meter,,25-Feb-2007,,,01/04/2020
+ASSET-00458,Switchgear 52Y,Circuit Breaker,GE Grid,20-Jul-2006,Decommissioned,2889.95,17-Jun-2022
+ASSET-00459,Capacitor Bank 90R,Transformer,,06/22/2007,Standby,778.06,2021-06-04
+ASSET-00460,Inverter 22I,Power Meter,Mitsubishi Electric,2022-02-10,Decommissioned,2847.9,07/05/2020
+ASSET-00461,Switchgear 42H,Capacitor Bank,Schneider Electric,11-Nov-2014,Decommissioned,4539.06,29-Apr-2022
+ASSET-00462,Transformer 02A,Capacitor Bank,Schneider Electric,04-Apr-2015,Offline,2238.42,18-Feb-2022
+ASSET-00463,Capacitor Bank 53L,Rectifier,GE Grid,12/12/2007,Standby,3461.28,03/27/2023
+ASSET-00464,Capacitor Bank 50L,Capacitor Bank,GE Grid,11/23/2019,Offline,3671.62,
+ASSET-00465,Power Meter 40I,Power Meter,Siemens,12-Jun-2018,Maintenance,4505.86,05/04/2024
+ASSET-00466,Rectifier 68H,Inverter,Hitachi Energy,01/19/2006,Offline,740.15,2020-05-21
+ASSET-00467,Capacitor Bank 17C,Rectifier,Eaton,27-Apr-2010,Active,2777.25,08/05/2020
+ASSET-00468,Substation 58L,Rectifier,Schneider Electric,2012-06-25,Active,1575.01,10/05/2020
+ASSET-00469,Switchgear 17G,Power Meter,Hitachi Energy,22-Apr-2018,,,2021-01-17
+ASSET-00470,Capacitor Bank 39C,Circuit Breaker,Eaton,14-Jan-2015,Decommissioned,4212.34,05/18/2022
+ASSET-00471,Capacitor Bank 84D,Transformer,,11/26/2009,Active,2257.56,17-Oct-2021
+ASSET-00472,Substation 00E,Capacitor Bank,Eaton,2017-09-12,Offline,507.78,04/17/2024
+ASSET-00473,Capacitor Bank 66R,Transformer,,2009-10-23,,322.42,
+ASSET-00474,Rectifier 17T,Capacitor Bank,Schneider Electric,2006-06-04,Decommissioned,,23-Mar-2022
+ASSET-00475,Substation 71F,Inverter,Mitsubishi Electric,30-May-2018,Decommissioned,2937.99,11/07/2023
+ASSET-00476,Power Meter 59J,Circuit Breaker,Siemens,11/24/2007,Active,1149.61,03-Feb-2022
+ASSET-00477,Circuit Breaker 12R,Power Meter,,24-Feb-2012,Maintenance,4681.54,09/26/2022
+ASSET-00478,Capacitor Bank 99J,Transformer,Schneider Electric,2016-09-13,Maintenance,1425.74,10/16/2021
+ASSET-00479,Capacitor Bank 56M,Transformer,Schneider Electric,16-Jan-2019,Standby,161.62,2022-10-17
+ASSET-00480,Switchgear 84D,Power Meter,GE Grid,2022-06-10,Offline,2715.14,19-Feb-2021
+ASSET-00481,Rectifier 89B,Circuit Breaker,Schneider Electric,2010-06-24,Active,2255.02,07-Jan-2020
+ASSET-00482,Switchgear 11P,Circuit Breaker,Hitachi Energy,06-Jul-2012,Offline,3374.21,2024-01-20
+ASSET-00483,Circuit Breaker 83B,Rectifier,GE Grid,2013-08-07,Maintenance,482.52,30-Jan-2020
+ASSET-00484,Capacitor Bank 73A,Capacitor Bank,Mitsubishi Electric,2008-11-25,Maintenance,2583.35,
+ASSET-00485,Rectifier 57Z,Inverter,Toshiba,07-Nov-2006,Active,,02/28/2024
+ASSET-00486,Substation 61U,Rectifier,Schneider Electric,11-Sep-2020,Maintenance,1622.9,
+ASSET-00487,Capacitor Bank 65Q,Power Meter,,06/29/2007,Maintenance,,28-Aug-2020
+ASSET-00488,Power Meter 45J,Rectifier,Mitsubishi Electric,04/18/2007,Standby,4719.84,06-Apr-2020
+ASSET-00489,Capacitor Bank 71F,Substation,Mitsubishi Electric,2008-05-05,Standby,4546.81,15-Oct-2023
+ASSET-00490,Inverter 11B,Power Meter,Toshiba,07/30/2021,Maintenance,,01/18/2021
+ASSET-00491,Rectifier 15Z,Capacitor Bank,ABB,2017-02-25,Active,782.33,
+ASSET-00492,Inverter 28D,Circuit Breaker,ABB,2012-12-24,Active,4276.33,01/17/2023
+ASSET-00493,Substation 98J,Substation,Mitsubishi Electric,14-Sep-2014,Maintenance,1879.67,04-Jul-2021
+ASSET-00494,Capacitor Bank 51A,Transformer,Eaton,2007-05-18,Maintenance,1895.51,
+ASSET-00495,Substation 56U,Capacitor Bank,Hitachi Energy,10/25/2015,Decommissioned,,12/08/2023
+ASSET-00496,Transformer 04M,Power Meter,Toshiba,05/02/2020,Standby,1789.21,08/22/2021
+ASSET-00497,Capacitor Bank 45G,Inverter,Toshiba,27-May-2015,Standby,4888.74,2020-01-30
+ASSET-00498,Inverter 98N,Substation,,09-Mar-2010,Active,4377.79,03/02/2020
+ASSET-00499,Rectifier 27O,Inverter,Siemens,05/27/2017,Offline,,2023-01-16
+ASSET-00500,Inverter 15J,Rectifier,ABB,2019-07-29,Offline,3652.87,06-Oct-2020
+ASSET-00501,Substation 51W,Substation,Toshiba,03/02/2005,Maintenance,2248.89,30-Jul-2022
+ASSET-00502,Circuit Breaker 49O,Inverter,Hitachi Energy,2013-05-18,Maintenance,4963.36,2021-11-18
+ASSET-00503,Capacitor Bank 68X,Transformer,ABB,11/03/2019,Decommissioned,,03/14/2024
+ASSET-00504,Power Meter 99R,Switchgear,Mitsubishi Electric,2017-03-26,Decommissioned,,04/24/2020
+ASSET-00505,Switchgear 80M,Power Meter,GE Grid,04/13/2016,Active,4038.08,11-Mar-2024
+ASSET-00506,Rectifier 40L,Power Meter,Mitsubishi Electric,10/01/2020,Offline,4853.29,2021-10-11
+ASSET-00507,Power Meter 44V,Capacitor Bank,GE Grid,03/17/2017,Decommissioned,2147.97,01-Sep-2021
+ASSET-00508,Power Meter 50L,Substation,Toshiba,27-Jul-2021,Offline,4487.32,2023-05-15
+ASSET-00509,Capacitor Bank 29Q,Inverter,Eaton,2008-09-14,Decommissioned,740.86,11-May-2022
+ASSET-00510,Circuit Breaker 61J,Rectifier,Hitachi Energy,10/16/2007,Standby,2956.54,04/03/2024
+ASSET-00511,Capacitor Bank 01V,Power Meter,Eaton,06-Oct-2009,Maintenance,476.09,13-Jun-2021
+ASSET-00512,Circuit Breaker 83Y,Power Meter,Hitachi Energy,09/08/2011,Decommissioned,1078.53,
+ASSET-00513,Transformer 67V,Rectifier,Schneider Electric,09-Aug-2007,Decommissioned,2399.33,2021-06-29
+ASSET-00514,Rectifier 25T,Transformer,Toshiba,2007-07-27,Active,4344.25,02-Feb-2021
+ASSET-00515,Substation 59M,Inverter,,04-Apr-2022,Standby,4933.86,2020-07-21
+ASSET-00516,Substation 10J,Power Meter,,23-Jan-2006,Maintenance,377.27,17-Mar-2022
+ASSET-00517,Power Meter 29D,Capacitor Bank,Siemens,14-Oct-2018,Standby,4802.47,09-Dec-2021
+ASSET-00518,Switchgear 14C,Power Meter,ABB,2012-03-29,Maintenance,3792.76,2022-05-02
+ASSET-00519,Transformer 67M,Circuit Breaker,Toshiba,13-Nov-2013,Standby,487.82,
+ASSET-00520,Substation 76R,Switchgear,Siemens,24-Jan-2021,Standby,2076.83,24-Feb-2022
+ASSET-00521,Substation 38H,Transformer,ABB,01/22/2010,Active,4576.33,2023-11-11
+ASSET-00522,Switchgear 56H,Substation,Schneider Electric,2018-05-10,Offline,2101.84,19-Aug-2023
+ASSET-00523,Switchgear 49F,Inverter,Toshiba,2014-11-26,Standby,2801.28,06/10/2020
+ASSET-00524,Substation 84C,Rectifier,Toshiba,24-Oct-2020,Maintenance,3565.72,09/05/2023
+ASSET-00525,Inverter 36M,Capacitor Bank,Siemens,2022-05-15,Maintenance,3788.46,2022-05-01
+ASSET-00526,Switchgear 00N,Transformer,Mitsubishi Electric,07/03/2018,,727.79,05/29/2024
+ASSET-00527,Inverter 43X,Circuit Breaker,GE Grid,2022-02-01,Offline,,03/19/2024
+ASSET-00528,Rectifier 24S,Circuit Breaker,Schneider Electric,16-Feb-2013,Maintenance,1939.76,2024-05-26
+ASSET-00529,Transformer 51A,Rectifier,,24-Aug-2010,Active,2791.64,2021-11-28
+ASSET-00530,Switchgear 76L,Switchgear,Schneider Electric,10/11/2009,Maintenance,259.05,05/13/2022
+ASSET-00531,Rectifier 26I,Circuit Breaker,Eaton,2010-06-02,Decommissioned,4139.93,10/26/2023
+ASSET-00532,Circuit Breaker 38J,Rectifier,ABB,22-Dec-2009,Standby,4181.2,01/17/2020
+ASSET-00533,Power Meter 51Z,Switchgear,Hitachi Energy,06/14/2021,Offline,1554.38,08/27/2021
+ASSET-00534,Inverter 06B,Transformer,Eaton,2006-05-18,Standby,2818.44,11-Sep-2020
+ASSET-00535,Transformer 71U,Inverter,ABB,2021-08-05,Standby,2344.09,19-Mar-2020
+ASSET-00536,Inverter 96K,Transformer,Hitachi Energy,02/21/2007,Decommissioned,182.86,02-Dec-2021
+ASSET-00537,Circuit Breaker 66S,Rectifier,Schneider Electric,2017-07-28,,62.11,2023-08-09
+ASSET-00538,Transformer 16B,Inverter,Siemens,17-Jun-2006,Standby,1350.25,
+ASSET-00539,Substation 52Z,Rectifier,Mitsubishi Electric,14-Jan-2012,Active,4782.33,05/26/2021
+ASSET-00540,Circuit Breaker 97S,Transformer,Eaton,04/17/2017,Maintenance,4179.5,2022-08-23
+ASSET-00541,Capacitor Bank 51B,Power Meter,GE Grid,12/24/2020,Maintenance,2389.08,2020-10-27
+ASSET-00542,Capacitor Bank 13B,Power Meter,Mitsubishi Electric,2006-08-01,Active,,01/31/2024
+ASSET-00543,Switchgear 96H,Transformer,ABB,2016-01-11,Maintenance,4468.8,15-Mar-2020
+ASSET-00544,Transformer 16T,Circuit Breaker,ABB,28-Sep-2022,Decommissioned,2114.93,11/04/2022
+ASSET-00545,Switchgear 53V,Circuit Breaker,Siemens,22-Apr-2014,,,2022-02-06
+ASSET-00546,Transformer 21G,Inverter,GE Grid,17-Dec-2013,Decommissioned,3454.82,
+ASSET-00547,Circuit Breaker 18G,Inverter,Toshiba,12/01/2010,Offline,,
+ASSET-00548,Transformer 35W,Power Meter,ABB,11/18/2017,,640.81,02-Nov-2022
+ASSET-00549,Substation 23G,Switchgear,Schneider Electric,26-Aug-2007,Decommissioned,1422.22,2022-01-05
+ASSET-00550,Power Meter 24M,Transformer,GE Grid,07/24/2013,Maintenance,,2023-09-24
+ASSET-00551,Capacitor Bank 29J,Switchgear,Toshiba,02-Aug-2012,Offline,380.29,19-Oct-2023
+ASSET-00552,Power Meter 12X,Inverter,Siemens,10/23/2018,Standby,,2021-01-22
+ASSET-00553,Transformer 77W,Switchgear,Siemens,09/27/2016,Maintenance,2926.28,2020-07-07
+ASSET-00554,Power Meter 99C,Rectifier,Hitachi Energy,28-May-2021,Offline,2849.59,03/18/2023
+ASSET-00555,Substation 99U,Substation,ABB,23-Mar-2005,Active,4348.31,2020-07-21
+ASSET-00556,Capacitor Bank 52C,Power Meter,Mitsubishi Electric,09/24/2009,Maintenance,,07/11/2020
+ASSET-00557,Rectifier 17C,Power Meter,Schneider Electric,2010-08-21,Active,2406.4,06/19/2020
+ASSET-00558,Transformer 44L,Rectifier,,17-Aug-2007,Offline,3486.51,2023-09-03
+ASSET-00559,Capacitor Bank 05G,Inverter,ABB,2014-07-22,Active,641.94,12-Nov-2020
+ASSET-00560,Power Meter 14D,Transformer,GE Grid,2010-02-11,Decommissioned,2587.0,22-Jun-2020
+ASSET-00561,Rectifier 70D,Transformer,Mitsubishi Electric,05/10/2010,Standby,2897.56,06/11/2020
+ASSET-00562,Inverter 54E,Circuit Breaker,ABB,10-Jan-2009,Active,4234.14,03/31/2023
+ASSET-00563,Capacitor Bank 19M,Capacitor Bank,ABB,11/02/2012,Decommissioned,856.09,24-Oct-2020
+ASSET-00564,Inverter 86D,Rectifier,,27-Mar-2016,Standby,339.63,
+ASSET-00565,Circuit Breaker 98Y,Capacitor Bank,Hitachi Energy,11/09/2008,,1632.42,02/02/2020
+ASSET-00566,Rectifier 07Z,Capacitor Bank,Hitachi Energy,04/17/2021,Offline,4397.67,04/07/2023
+ASSET-00567,Rectifier 93U,Transformer,Eaton,03-Mar-2012,Maintenance,,23-Aug-2023
+ASSET-00568,Capacitor Bank 97G,Inverter,Schneider Electric,27-Jun-2010,Decommissioned,858.38,
+ASSET-00569,Circuit Breaker 20C,Power Meter,Mitsubishi Electric,2018-12-25,Standby,1399.72,
+ASSET-00570,Power Meter 15T,Transformer,Schneider Electric,2013-04-17,Maintenance,2126.59,05/25/2024
+ASSET-00571,Switchgear 18P,Rectifier,Schneider Electric,09-May-2009,Maintenance,4564.92,2021-08-21
+ASSET-00572,Transformer 20P,Rectifier,ABB,2010-06-26,Offline,1812.12,2020-11-15
+ASSET-00573,Circuit Breaker 77H,Power Meter,Siemens,2022-06-11,,,28-Jul-2020
+ASSET-00574,Rectifier 89K,Inverter,Schneider Electric,2009-12-31,,2671.58,24-Aug-2021
+ASSET-00575,Switchgear 55S,Inverter,Toshiba,08/30/2010,Offline,4684.77,
+ASSET-00576,Rectifier 66X,Inverter,Hitachi Energy,16-Feb-2011,Offline,2593.64,04/30/2024
+ASSET-00577,Capacitor Bank 59D,Capacitor Bank,GE Grid,18-Oct-2018,Active,3843.89,
+ASSET-00578,Power Meter 51V,Substation,Schneider Electric,20-Aug-2005,Decommissioned,957.08,04-Feb-2024
+ASSET-00579,Substation 18R,Transformer,Mitsubishi Electric,2014-08-24,,517.82,2023-10-13
+ASSET-00580,Rectifier 64Q,Inverter,Toshiba,05/15/2012,Standby,3775.51,2022-01-25
+ASSET-00581,Power Meter 92V,Circuit Breaker,GE Grid,01/15/2021,Active,2741.38,2020-05-16
+ASSET-00582,Inverter 19Q,Inverter,ABB,2010-10-21,,,01/31/2021
+ASSET-00583,Rectifier 25T,Inverter,ABB,23-Dec-2018,Maintenance,4142.77,16-Sep-2023
+ASSET-00584,Switchgear 62M,Power Meter,Schneider Electric,09-Nov-2009,Active,3440.59,01/16/2023
+ASSET-00585,Power Meter 14J,Switchgear,ABB,11-Mar-2011,Standby,,2021-03-28
+ASSET-00586,Circuit Breaker 65I,Power Meter,Mitsubishi Electric,05/20/2022,Active,3442.95,12/29/2023
+ASSET-00587,Power Meter 81P,Circuit Breaker,,16-Sep-2010,Maintenance,3457.32,12/01/2022
+ASSET-00588,Circuit Breaker 68X,Transformer,Mitsubishi Electric,08/29/2016,Decommissioned,524.38,2023-02-19
+ASSET-00589,Circuit Breaker 05T,Circuit Breaker,Hitachi Energy,2007-05-06,Active,2921.23,27-May-2024
+ASSET-00590,Substation 23V,Switchgear,Schneider Electric,11/14/2017,Active,4125.41,2021-03-25
+ASSET-00591,Switchgear 73O,Circuit Breaker,GE Grid,2009-07-02,Standby,113.84,07-Jan-2022
+ASSET-00592,Transformer 22E,Inverter,Eaton,2005-07-25,Maintenance,2614.95,
+ASSET-00593,Switchgear 41G,Circuit Breaker,ABB,15-Oct-2022,Active,1896.42,2022-12-04
+ASSET-00594,Capacitor Bank 88C,Transformer,GE Grid,2019-04-15,Standby,,14-Sep-2021
+ASSET-00595,Rectifier 59I,Inverter,Eaton,2008-04-11,Maintenance,1734.55,2021-09-17
+ASSET-00596,Switchgear 96J,Inverter,Siemens,11-Mar-2021,Offline,4558.4,2022-11-27
+ASSET-00597,Rectifier 22S,Inverter,Eaton,01-May-2006,Maintenance,556.97,18-Jan-2024
+ASSET-00598,Rectifier 92U,Power Meter,GE Grid,2022-02-16,Offline,815.05,23-Dec-2023
+ASSET-00599,Rectifier 70A,Substation,GE Grid,03/04/2008,,1144.51,
+ASSET-00600,Substation 53C,Substation,,08-Jun-2009,,982.66,08-Nov-2022
+ASSET-00601,Transformer 94W,Transformer,Eaton,15-Jan-2005,Maintenance,4490.43,07/19/2022
+ASSET-00602,Circuit Breaker 73I,Substation,Siemens,07-Sep-2019,Standby,3086.47,2022-10-17
+ASSET-00603,Switchgear 34Z,Circuit Breaker,GE Grid,04/26/2019,Maintenance,4165.51,11/21/2020
+ASSET-00604,Capacitor Bank 73X,Switchgear,,24-Jun-2006,Decommissioned,2651.98,05/11/2020
+ASSET-00605,Switchgear 97D,Capacitor Bank,Mitsubishi Electric,2019-08-06,Active,2683.87,2021-11-12
+ASSET-00606,Circuit Breaker 46G,Substation,ABB,05/28/2021,,2778.01,23-Nov-2021
+ASSET-00607,Power Meter 86K,Rectifier,GE Grid,05-Dec-2016,Offline,3793.72,12/16/2021
+ASSET-00608,Rectifier 39I,Circuit Breaker,Toshiba,04/29/2008,Offline,614.14,2021-10-24
+ASSET-00609,Power Meter 40P,Circuit Breaker,ABB,07/22/2009,Maintenance,2329.43,02-Feb-2024
+ASSET-00610,Capacitor Bank 75J,Rectifier,Siemens,2021-03-27,Active,428.18,26-Oct-2022
+ASSET-00611,Power Meter 18H,Switchgear,,11/08/2007,Active,4103.28,2023-03-13
+ASSET-00612,Power Meter 41W,Capacitor Bank,Hitachi Energy,11/27/2018,Standby,4620.88,2023-05-28
+ASSET-00613,Rectifier 24C,Circuit Breaker,Schneider Electric,2011-06-08,Standby,2423.62,01/21/2020
+ASSET-00614,Circuit Breaker 82B,Rectifier,,30-Mar-2005,Standby,1592.29,2020-01-31
+ASSET-00615,Circuit Breaker 13C,Transformer,Mitsubishi Electric,2022-10-12,Active,1844.71,
+ASSET-00616,Circuit Breaker 50A,Substation,Hitachi Energy,2022-09-08,Offline,4094.34,2020-12-23
+ASSET-00617,Switchgear 06G,Inverter,,05-Oct-2017,Standby,4454.15,06/21/2022
+ASSET-00618,Transformer 53Y,Rectifier,Toshiba,28-Dec-2011,Maintenance,,26-Aug-2021
+ASSET-00619,Switchgear 15O,Capacitor Bank,ABB,10/01/2015,Standby,3829.77,2023-01-23
+ASSET-00620,Power Meter 05G,Rectifier,Siemens,2017-04-30,Maintenance,1743.12,2020-04-02
+ASSET-00621,Transformer 52I,Rectifier,ABB,04/08/2010,,3563.98,
+ASSET-00622,Inverter 04E,Switchgear,Siemens,08/19/2013,Offline,192.36,2021-06-25
+ASSET-00623,Switchgear 27C,Power Meter,Eaton,31-May-2019,Maintenance,,25-Mar-2022
+ASSET-00624,Switchgear 90F,Inverter,GE Grid,11-Jun-2017,Standby,1150.67,06/25/2021
+ASSET-00625,Rectifier 04N,Power Meter,Siemens,18-May-2014,Offline,4291.24,
+ASSET-00626,Circuit Breaker 28U,Power Meter,Siemens,2018-07-11,Offline,,2021-08-31
+ASSET-00627,Circuit Breaker 98B,Power Meter,Mitsubishi Electric,23-Jan-2019,Active,1171.54,07/01/2021
+ASSET-00628,Transformer 14P,Capacitor Bank,Eaton,2021-06-01,,670.45,2020-11-10
+ASSET-00629,Switchgear 41D,Inverter,,06-Aug-2017,Standby,694.58,03/02/2021
+ASSET-00630,Circuit Breaker 36O,Power Meter,Mitsubishi Electric,06/17/2021,Maintenance,439.09,12/10/2020
+ASSET-00631,Switchgear 97E,Transformer,Mitsubishi Electric,08-Jun-2015,Standby,3469.55,10/15/2021
+ASSET-00632,Power Meter 17M,Power Meter,ABB,19-Sep-2016,Decommissioned,3930.95,2023-11-18
+ASSET-00633,Inverter 80O,Switchgear,Schneider Electric,19-Jul-2018,Active,,02/22/2023
+ASSET-00634,Circuit Breaker 89P,Rectifier,Eaton,12-Sep-2009,Offline,3884.73,16-Jun-2021
+ASSET-00635,Substation 24B,Transformer,,19-Jan-2009,Active,3798.8,09-Sep-2023
+ASSET-00636,Inverter 09W,Circuit Breaker,Eaton,10/26/2012,Decommissioned,260.46,2020-07-22
+ASSET-00637,Circuit Breaker 39A,Rectifier,ABB,2010-07-04,,583.7,2021-03-24
+ASSET-00638,Substation 21H,Switchgear,GE Grid,19-Apr-2012,,3975.62,2021-08-12
+ASSET-00639,Substation 51H,Inverter,Schneider Electric,08/18/2018,Decommissioned,2591.72,21-Mar-2023
+ASSET-00640,Circuit Breaker 88Y,Transformer,Hitachi Energy,2006-10-09,Active,343.36,03/08/2023
+ASSET-00641,Inverter 88B,Substation,,29-Mar-2018,Active,638.66,27-Aug-2023
+ASSET-00642,Rectifier 67C,Circuit Breaker,ABB,2005-03-07,Decommissioned,1302.41,2022-01-29
+ASSET-00643,Transformer 65Q,Capacitor Bank,Eaton,12/12/2009,Decommissioned,377.92,10-Aug-2021
+ASSET-00644,Substation 05Y,Capacitor Bank,Mitsubishi Electric,2019-10-25,Offline,,2022-07-02
+ASSET-00645,Circuit Breaker 15P,Switchgear,GE Grid,03/08/2007,Standby,3785.02,2022-10-15
+ASSET-00646,Rectifier 19V,Inverter,Siemens,07/19/2012,Standby,3922.74,14-Jun-2020
+ASSET-00647,Rectifier 52C,Power Meter,GE Grid,22-Sep-2007,Decommissioned,4604.49,
+ASSET-00648,Rectifier 58V,Power Meter,ABB,15-Apr-2006,Standby,1066.74,28-Apr-2024
+ASSET-00649,Power Meter 27S,Switchgear,Mitsubishi Electric,01/29/2018,Maintenance,,2024-02-28
+ASSET-00650,Inverter 72Z,Inverter,ABB,09/23/2022,Maintenance,964.67,09/09/2020
+ASSET-00651,Substation 21T,Rectifier,,2006-12-16,Maintenance,1790.09,2020-07-20
+ASSET-00652,Circuit Breaker 70S,Rectifier,Siemens,10/27/2021,Offline,499.36,04/29/2024
+ASSET-00653,Rectifier 30Y,Rectifier,Eaton,2005-05-14,Standby,4237.01,04/30/2024
+ASSET-00654,Transformer 30U,Circuit Breaker,Schneider Electric,08/19/2022,,4712.13,29-Mar-2024
+ASSET-00655,Transformer 48Z,Rectifier,ABB,2011-08-18,,,2023-12-13
+ASSET-00656,Capacitor Bank 87Q,Substation,Siemens,16-May-2022,Standby,1771.79,26-Sep-2022
+ASSET-00657,Rectifier 03S,Transformer,Schneider Electric,19-Nov-2012,Offline,844.76,07-Mar-2023
+ASSET-00658,Transformer 50P,Capacitor Bank,Siemens,08-Oct-2010,Active,2528.14,10-Feb-2024
+ASSET-00659,Substation 54H,Rectifier,Schneider Electric,03/25/2006,Decommissioned,3656.34,03/17/2024
+ASSET-00660,Inverter 56Z,Switchgear,Toshiba,21-Feb-2013,Active,,13-Apr-2022
+ASSET-00661,Inverter 76V,Switchgear,Hitachi Energy,2005-01-04,Decommissioned,2872.67,30-May-2023
+ASSET-00662,Circuit Breaker 27S,Power Meter,Eaton,12/16/2007,Maintenance,540.57,2020-04-23
+ASSET-00663,Transformer 75Z,Substation,Schneider Electric,08/04/2018,Decommissioned,2911.76,2021-11-13
+ASSET-00664,Switchgear 84Z,Substation,Hitachi Energy,06/12/2018,Decommissioned,119.22,2023-11-05
+ASSET-00665,Transformer 16F,Circuit Breaker,,26-Oct-2011,Offline,1124.14,2023-05-15
+ASSET-00666,Capacitor Bank 69L,Rectifier,Eaton,10-Jul-2005,Offline,998.16,
+ASSET-00667,Switchgear 84U,Rectifier,ABB,2007-05-03,Offline,,
+ASSET-00668,Capacitor Bank 11U,Circuit Breaker,Siemens,06-Sep-2014,Standby,4513.22,05/03/2021
+ASSET-00669,Rectifier 44C,Substation,Hitachi Energy,11/04/2016,Maintenance,2708.78,01-Mar-2022
+ASSET-00670,Rectifier 96K,Transformer,Mitsubishi Electric,2014-05-30,Maintenance,4869.22,2020-09-20
+ASSET-00671,Circuit Breaker 75C,Capacitor Bank,Eaton,08/15/2011,Decommissioned,538.49,09/18/2020
+ASSET-00672,Capacitor Bank 05N,Inverter,ABB,30-Sep-2018,Offline,1109.38,13-Oct-2023
+ASSET-00673,Circuit Breaker 64O,Circuit Breaker,,02/27/2005,Maintenance,,2022-12-28
+ASSET-00674,Substation 01Q,Power Meter,ABB,12/16/2010,Maintenance,3553.39,05/07/2020
+ASSET-00675,Transformer 65G,Capacitor Bank,Toshiba,2022-03-24,Decommissioned,1863.99,10-May-2024
+ASSET-00676,Switchgear 20J,Power Meter,Toshiba,19-Jun-2007,Decommissioned,2967.43,
+ASSET-00677,Switchgear 97C,Substation,Hitachi Energy,01/05/2015,Active,2226.35,11/02/2023
+ASSET-00678,Circuit Breaker 21P,Capacitor Bank,Siemens,25-Dec-2008,Active,4790.85,09/05/2023
+ASSET-00679,Transformer 55Y,Substation,Toshiba,08-Oct-2013,Decommissioned,945.2,02/15/2023
+ASSET-00680,Inverter 90M,Switchgear,Schneider Electric,06-Jul-2013,Active,,09/11/2022
+ASSET-00681,Switchgear 27X,Power Meter,Hitachi Energy,01/25/2020,Maintenance,1929.09,2023-04-02
+ASSET-00682,Inverter 57W,Circuit Breaker,Schneider Electric,2021-06-16,Decommissioned,1110.66,
+ASSET-00683,Transformer 19I,Transformer,Eaton,07/23/2016,Decommissioned,1176.39,12/27/2021
+ASSET-00684,Inverter 85Z,Capacitor Bank,ABB,04-Sep-2020,Offline,608.59,08/23/2020
+ASSET-00685,Substation 54P,Rectifier,ABB,12/06/2005,Maintenance,4923.83,
+ASSET-00686,Capacitor Bank 10V,Circuit Breaker,GE Grid,12/15/2008,Maintenance,661.9,07-Apr-2024
+ASSET-00687,Rectifier 27H,Transformer,Siemens,04/20/2007,Standby,596.06,
+ASSET-00688,Rectifier 68H,Inverter,Siemens,01-Jul-2012,Standby,722.77,2021-12-08
+ASSET-00689,Circuit Breaker 44T,Transformer,Siemens,10/28/2012,Offline,3823.25,2021-01-03
+ASSET-00690,Substation 73N,Capacitor Bank,GE Grid,01/13/2019,Standby,3538.42,2023-01-24
+ASSET-00691,Switchgear 47M,Power Meter,Siemens,29-Jul-2022,Active,2807.8,09/14/2021
+ASSET-00692,Circuit Breaker 12E,Power Meter,Toshiba,01-May-2005,Decommissioned,251.01,02-Sep-2021
+ASSET-00693,Circuit Breaker 72T,Power Meter,Hitachi Energy,2013-12-17,,1674.17,10/19/2022
+ASSET-00694,Rectifier 71Z,Inverter,Mitsubishi Electric,2014-10-11,Maintenance,622.83,
+ASSET-00695,Transformer 55T,Switchgear,Schneider Electric,29-Jul-2018,Standby,1453.88,2022-05-02
+ASSET-00696,Switchgear 18I,Capacitor Bank,Schneider Electric,2016-08-21,,3021.93,
+ASSET-00697,Circuit Breaker 44K,Substation,Siemens,01/28/2011,Maintenance,1594.43,2022-03-22
+ASSET-00698,Switchgear 25G,Substation,Mitsubishi Electric,09/06/2015,Standby,4882.09,07/19/2022
+ASSET-00699,Capacitor Bank 31M,Substation,GE Grid,09-Jun-2012,Decommissioned,2247.58,12/12/2022
+ASSET-00700,Transformer 23Y,Inverter,Hitachi Energy,2014-02-26,Decommissioned,,14-Jun-2023
+ASSET-00701,Switchgear 70X,Power Meter,GE Grid,06/22/2011,Standby,1488.42,02/06/2020
+ASSET-00702,Inverter 89X,Rectifier,,2011-10-18,,,2024-05-11
+ASSET-00703,Circuit Breaker 78I,Rectifier,Hitachi Energy,03/28/2013,Offline,984.49,2023-05-20
+ASSET-00704,Inverter 91E,Inverter,Eaton,2012-01-14,Standby,394.57,06-Dec-2021
+ASSET-00705,Transformer 46T,Inverter,,2011-11-25,,4213.24,10/14/2021
+ASSET-00706,Substation 78A,Power Meter,Hitachi Energy,2017-02-11,Standby,2404.6,27-Dec-2021
+ASSET-00707,Inverter 69E,Power Meter,ABB,2008-08-18,Offline,3411.7,27-Dec-2023
+ASSET-00708,Circuit Breaker 25P,Inverter,Siemens,03-Sep-2007,,937.52,12/04/2023
+ASSET-00709,Circuit Breaker 17D,Capacitor Bank,Schneider Electric,06-Oct-2021,Decommissioned,4993.68,09/23/2020
+ASSET-00710,Rectifier 85I,Circuit Breaker,GE Grid,24-Mar-2005,Active,2483.66,08/06/2021
+ASSET-00711,Transformer 89L,Power Meter,Siemens,06/10/2006,Maintenance,,2023-07-21
+ASSET-00712,Rectifier 26G,Rectifier,Mitsubishi Electric,19-Aug-2017,Offline,2218.39,09/24/2023
+ASSET-00713,Circuit Breaker 01H,Circuit Breaker,ABB,09/25/2015,Standby,3309.81,04/03/2020
+ASSET-00714,Capacitor Bank 24K,Rectifier,Toshiba,05/08/2014,Decommissioned,470.78,
+ASSET-00715,Circuit Breaker 25T,Substation,Eaton,23-Mar-2011,Decommissioned,759.67,02/02/2021
+ASSET-00716,Rectifier 35H,Power Meter,Eaton,07/16/2014,Standby,2033.09,01/31/2020
+ASSET-00717,Rectifier 41Q,Power Meter,Hitachi Energy,23-Jul-2012,Maintenance,,
+ASSET-00718,Transformer 38R,Transformer,ABB,2009-05-13,Standby,553.52,12/01/2021
+ASSET-00719,Substation 24N,Capacitor Bank,Toshiba,11/21/2022,,4630.19,15-Aug-2023
+ASSET-00720,Capacitor Bank 81G,Circuit Breaker,Siemens,11-Apr-2021,,4890.37,07-Jun-2023
+ASSET-00721,Power Meter 29L,Substation,Hitachi Energy,09-Feb-2006,Active,,07/19/2022
+ASSET-00722,Circuit Breaker 22Q,Rectifier,GE Grid,10/25/2016,Standby,4877.28,13-Mar-2020
+ASSET-00723,Substation 99V,Circuit Breaker,,12/13/2010,Decommissioned,1726.23,
+ASSET-00724,Transformer 90B,Switchgear,Eaton,04-Feb-2009,Active,2995.06,04/22/2021
+ASSET-00725,Switchgear 10P,Substation,GE Grid,08/20/2022,Standby,4953.77,04/29/2023
+ASSET-00726,Substation 94P,Rectifier,Toshiba,28-Sep-2015,Standby,657.67,09/26/2021
+ASSET-00727,Circuit Breaker 39A,Inverter,Hitachi Energy,2005-04-15,Decommissioned,4198.64,16-Jul-2020
+ASSET-00728,Substation 90F,Capacitor Bank,Toshiba,03/04/2012,Maintenance,3639.74,2023-04-15
+ASSET-00729,Inverter 84P,Inverter,GE Grid,06/06/2008,Standby,1428.67,
+ASSET-00730,Rectifier 47P,Switchgear,GE Grid,21-Apr-2017,Active,3581.79,18-Oct-2022
+ASSET-00731,Rectifier 64D,Substation,Schneider Electric,2013-11-02,Decommissioned,2930.5,03-Nov-2023
+ASSET-00732,Circuit Breaker 10K,Transformer,Siemens,2013-12-11,Offline,1401.22,2022-08-04
+ASSET-00733,Inverter 76E,Switchgear,Mitsubishi Electric,03/03/2014,Maintenance,3957.99,
+ASSET-00734,Capacitor Bank 73V,Substation,Siemens,09/03/2016,Decommissioned,3236.96,2021-07-05
+ASSET-00735,Rectifier 92U,Rectifier,GE Grid,04/05/2011,Active,2031.17,2024-02-27
+ASSET-00736,Transformer 55Z,Power Meter,Hitachi Energy,2019-06-05,,2405.34,2021-08-03
+ASSET-00737,Rectifier 25G,Capacitor Bank,Siemens,06-Apr-2019,Active,,08/03/2020
+ASSET-00738,Power Meter 81U,Inverter,Hitachi Energy,09/01/2017,Standby,2052.0,2022-05-31
+ASSET-00739,Capacitor Bank 37H,Capacitor Bank,Siemens,08/19/2018,Decommissioned,2448.44,12/25/2021
+ASSET-00740,Power Meter 47P,Switchgear,Mitsubishi Electric,2020-05-03,Maintenance,1430.51,2024-06-17
+ASSET-00741,Power Meter 21D,Capacitor Bank,Eaton,18-Jun-2009,Decommissioned,3851.6,2023-11-13
+ASSET-00742,Transformer 46N,Rectifier,ABB,2012-10-11,Active,584.78,19-Feb-2023
+ASSET-00743,Inverter 63K,Substation,GE Grid,2014-03-09,Active,1290.91,2020-02-04
+ASSET-00744,Power Meter 59U,Inverter,GE Grid,09/16/2019,Offline,2511.51,10/12/2022
+ASSET-00745,Capacitor Bank 53W,Switchgear,Mitsubishi Electric,2011-09-03,Offline,3160.44,2023-04-30
+ASSET-00746,Rectifier 27G,Power Meter,Toshiba,02/02/2010,Standby,716.31,2020-12-10
+ASSET-00747,Circuit Breaker 77T,Rectifier,Siemens,2005-05-02,Active,543.04,07/23/2023
+ASSET-00748,Capacitor Bank 70F,Capacitor Bank,Schneider Electric,05/06/2019,Offline,311.62,08/01/2020
+ASSET-00749,Substation 68D,Power Meter,Eaton,30-Jul-2009,Offline,387.73,2021-10-03
+ASSET-00750,Rectifier 33L,Inverter,ABB,05-Aug-2022,Decommissioned,3406.63,10/01/2021
+ASSET-00751,Transformer 50D,Rectifier,Siemens,09/29/2015,Standby,4861.76,
+ASSET-00752,Power Meter 47M,Power Meter,GE Grid,03/18/2015,,1944.03,2024-01-15
+ASSET-00753,Circuit Breaker 74I,Power Meter,Mitsubishi Electric,08/16/2006,Decommissioned,3412.06,22-Aug-2022
+ASSET-00754,Power Meter 01B,Circuit Breaker,Hitachi Energy,15-May-2008,Standby,806.05,22-Sep-2021
+ASSET-00755,Transformer 24U,Rectifier,Toshiba,2010-07-23,Standby,3128.74,11/26/2023
+ASSET-00756,Capacitor Bank 56X,Switchgear,ABB,05/01/2012,Decommissioned,526.85,2021-09-18
+ASSET-00757,Substation 06D,Switchgear,ABB,20-Mar-2021,Offline,428.76,03/19/2021
+ASSET-00758,Rectifier 98M,Circuit Breaker,Schneider Electric,04/11/2008,Offline,,07/17/2020
+ASSET-00759,Capacitor Bank 58S,Circuit Breaker,Mitsubishi Electric,05/21/2016,Maintenance,,
+ASSET-00760,Substation 16G,Switchgear,ABB,04/13/2017,,3974.02,18-Oct-2022
+ASSET-00761,Switchgear 78R,Circuit Breaker,Siemens,10/08/2013,Standby,1049.56,03/05/2024
+ASSET-00762,Power Meter 99H,Circuit Breaker,Mitsubishi Electric,09/04/2005,Maintenance,3327.36,08-Dec-2023
+ASSET-00763,Rectifier 21Z,Switchgear,Schneider Electric,02/15/2009,Decommissioned,2476.74,01-May-2020
+ASSET-00764,Rectifier 55J,Rectifier,GE Grid,09-Oct-2011,Maintenance,1345.24,10/10/2020
+ASSET-00765,Substation 52M,Power Meter,,12/10/2010,Active,1750.9,
+ASSET-00766,Switchgear 98Z,Rectifier,Eaton,01/31/2017,,4305.38,
+ASSET-00767,Circuit Breaker 80C,Power Meter,Hitachi Energy,05/15/2022,Active,2755.77,06/28/2021
+ASSET-00768,Inverter 02T,Circuit Breaker,Mitsubishi Electric,2020-03-17,Standby,,
+ASSET-00769,Circuit Breaker 57H,Circuit Breaker,Hitachi Energy,19-Dec-2017,Standby,206.41,
+ASSET-00770,Rectifier 72M,Transformer,Hitachi Energy,10/01/2014,Decommissioned,,
+ASSET-00771,Rectifier 82U,Capacitor Bank,Toshiba,2009-12-06,Offline,4578.95,23-Jul-2021
+ASSET-00772,Transformer 95K,Capacitor Bank,Eaton,06/24/2016,Maintenance,1948.97,10/23/2020
+ASSET-00773,Substation 69V,Power Meter,GE Grid,2018-10-10,Active,1607.07,2020-05-15
+ASSET-00774,Switchgear 49V,Inverter,ABB,2007-09-11,Maintenance,1912.87,05/05/2021
+ASSET-00775,Inverter 88I,Circuit Breaker,GE Grid,2016-09-10,,2325.3,25-Jun-2022
+ASSET-00776,Circuit Breaker 79T,Substation,Schneider Electric,09/01/2015,Active,212.66,26-Jul-2020
+ASSET-00777,Substation 70X,Circuit Breaker,ABB,30-Nov-2014,Active,2805.5,11/05/2021
+ASSET-00778,Capacitor Bank 51A,Transformer,Schneider Electric,07-Feb-2014,Standby,,01-Jul-2023
+ASSET-00779,Transformer 94Y,Power Meter,ABB,06/16/2018,Maintenance,1550.07,01/11/2021
+ASSET-00780,Switchgear 09E,Rectifier,Schneider Electric,02/21/2020,,3544.99,
+ASSET-00781,Transformer 49K,Circuit Breaker,Toshiba,09/22/2022,Maintenance,2482.82,04/16/2024
+ASSET-00782,Rectifier 30L,Rectifier,Toshiba,2019-02-01,Active,715.72,06/28/2023
+ASSET-00783,Transformer 72H,Switchgear,Hitachi Energy,2011-04-05,Offline,3592.83,05/27/2021
+ASSET-00784,Inverter 96J,Switchgear,Mitsubishi Electric,03-Apr-2009,Decommissioned,2462.9,
+ASSET-00785,Rectifier 30K,Circuit Breaker,ABB,25-Dec-2012,,591.44,
+ASSET-00786,Circuit Breaker 13B,Circuit Breaker,Hitachi Energy,25-Jul-2013,Decommissioned,3391.37,2020-03-24
+ASSET-00787,Circuit Breaker 75A,Inverter,GE Grid,2007-09-23,Maintenance,3317.39,12/06/2023
+ASSET-00788,Capacitor Bank 26S,Transformer,Toshiba,09/06/2010,Decommissioned,3442.6,03-Dec-2022
+ASSET-00789,Rectifier 36G,Switchgear,Eaton,2008-07-04,Decommissioned,2882.44,2023-05-25
+ASSET-00790,Rectifier 97V,Switchgear,Toshiba,03/04/2007,Decommissioned,2405.76,2023-05-17
+ASSET-00791,Switchgear 02H,Substation,Eaton,2006-10-31,Decommissioned,4279.04,02/03/2020
+ASSET-00792,Rectifier 38U,Switchgear,ABB,05-Jul-2018,Standby,2558.09,22-Dec-2020
+ASSET-00793,Inverter 78Y,Switchgear,ABB,2007-11-01,Offline,1987.35,02/28/2021
+ASSET-00794,Capacitor Bank 52D,Substation,Schneider Electric,06-Dec-2013,Offline,2498.72,12/13/2023
+ASSET-00795,Switchgear 85I,Transformer,,2010-04-14,Decommissioned,,2023-12-04
+ASSET-00796,Inverter 54N,Capacitor Bank,Siemens,04/07/2018,Offline,3103.85,13-Sep-2020
+ASSET-00797,Transformer 73P,Power Meter,GE Grid,2012-10-21,Offline,1796.18,
+ASSET-00798,Circuit Breaker 48T,Rectifier,Hitachi Energy,09/02/2014,Standby,,2023-09-21
+ASSET-00799,Capacitor Bank 34X,Transformer,Schneider Electric,2009-04-20,Decommissioned,,01/02/2024
+ASSET-00800,Power Meter 43S,Inverter,ABB,2022-12-04,Maintenance,189.33,2021-05-16
+ASSET-00801,Circuit Breaker 75E,Substation,GE Grid,2005-12-22,Decommissioned,273.34,26-Feb-2020
+ASSET-00802,Substation 58Y,Inverter,Hitachi Energy,02/21/2017,Offline,4192.82,2020-11-08
+ASSET-00803,Circuit Breaker 44H,Capacitor Bank,Mitsubishi Electric,03/15/2021,Maintenance,1776.94,2022-07-02
+ASSET-00804,Circuit Breaker 98Y,Rectifier,Siemens,09-Apr-2014,Offline,3723.18,2023-04-29
+ASSET-00805,Rectifier 65X,Rectifier,Eaton,2020-02-20,Offline,183.15,29-Aug-2020
+ASSET-00806,Inverter 24C,Switchgear,Eaton,10-Jan-2011,Active,4462.15,04-Feb-2020
+ASSET-00807,Rectifier 41W,Circuit Breaker,Schneider Electric,14-Jul-2020,Active,1739.22,2022-04-28
+ASSET-00808,Rectifier 74V,Power Meter,Siemens,20-Oct-2019,Active,531.88,10/01/2023
+ASSET-00809,Power Meter 73M,Circuit Breaker,Mitsubishi Electric,07/16/2015,Offline,1758.46,2021-07-06
+ASSET-00810,Power Meter 84J,Substation,Toshiba,22-May-2021,Decommissioned,1818.96,17-Apr-2020
+ASSET-00811,Capacitor Bank 42G,Transformer,GE Grid,2012-09-23,Decommissioned,1788.78,11/02/2021
+ASSET-00812,Rectifier 99P,Switchgear,ABB,01/14/2020,Offline,3323.14,28-May-2020
+ASSET-00813,Power Meter 30Q,Substation,Toshiba,06/12/2017,Active,1275.69,12-Jun-2024
+ASSET-00814,Switchgear 83O,Inverter,ABB,2013-11-03,Offline,3258.01,11/15/2020
+ASSET-00815,Switchgear 30G,Capacitor Bank,Schneider Electric,2015-05-01,Decommissioned,2983.03,08/15/2022
+ASSET-00816,Capacitor Bank 65T,Inverter,ABB,02-Jan-2005,Decommissioned,4556.43,11-Jun-2020
+ASSET-00817,Switchgear 71R,Substation,Siemens,08/21/2009,Standby,374.23,2020-01-15
+ASSET-00818,Capacitor Bank 20J,Capacitor Bank,Siemens,10/04/2014,Decommissioned,1559.32,2023-03-18
+ASSET-00819,Substation 26P,Rectifier,,14-Apr-2005,Standby,1721.09,02/14/2022
+ASSET-00820,Power Meter 77P,Inverter,Schneider Electric,09/27/2021,Offline,147.57,2022-01-11
+ASSET-00821,Rectifier 34U,Circuit Breaker,GE Grid,2015-03-13,,1664.28,2020-10-10
+ASSET-00822,Capacitor Bank 40X,Substation,,08/25/2019,Standby,2331.5,2023-08-03
+ASSET-00823,Capacitor Bank 19O,Substation,Hitachi Energy,2012-11-13,,4323.67,02/15/2020
+ASSET-00824,Inverter 80L,Circuit Breaker,ABB,2017-09-18,Standby,,19-Aug-2021
+ASSET-00825,Rectifier 62C,Transformer,Eaton,04-Jan-2019,Decommissioned,,2020-07-15
+ASSET-00826,Substation 67L,Power Meter,ABB,11/16/2019,Decommissioned,1369.76,27-Oct-2020
+ASSET-00827,Inverter 40A,Circuit Breaker,Siemens,2013-07-03,Maintenance,3494.99,05-Jun-2021
+ASSET-00828,Power Meter 49M,Rectifier,ABB,04/06/2018,Offline,2960.55,2021-06-02
+ASSET-00829,Transformer 15S,Rectifier,GE Grid,07/04/2012,Offline,4929.54,15-Jul-2023
+ASSET-00830,Rectifier 78H,Inverter,Toshiba,09/12/2007,Decommissioned,1919.8,11/30/2020
+ASSET-00831,Transformer 72G,Rectifier,Schneider Electric,25-Feb-2013,Standby,1981.99,29-Sep-2022
+ASSET-00832,Rectifier 74M,Circuit Breaker,ABB,04/02/2014,Active,2884.07,11-Aug-2021
+ASSET-00833,Substation 15K,Switchgear,Hitachi Energy,02/23/2014,Standby,4051.22,05-Oct-2021
+ASSET-00834,Inverter 74T,Transformer,ABB,2011-05-26,Decommissioned,545.28,05/12/2023
+ASSET-00835,Capacitor Bank 20V,Power Meter,Siemens,2011-03-17,Offline,3391.8,2021-01-10
+ASSET-00836,Inverter 54K,Inverter,Toshiba,2014-11-08,,1713.04,2021-10-26
+ASSET-00837,Transformer 32N,Rectifier,Siemens,29-Jun-2020,Maintenance,2538.7,
+ASSET-00838,Rectifier 66G,Circuit Breaker,Schneider Electric,05/28/2020,Decommissioned,3836.27,2021-06-23
+ASSET-00839,Circuit Breaker 51Z,Inverter,Mitsubishi Electric,2021-09-28,Standby,1730.72,03-Jun-2023
+ASSET-00840,Power Meter 12I,Substation,Mitsubishi Electric,2015-11-29,Standby,,2022-09-09
+ASSET-00841,Capacitor Bank 75P,Power Meter,,2010-03-06,Maintenance,1848.5,2023-04-24
+ASSET-00842,Transformer 04Y,Circuit Breaker,Siemens,2005-10-03,Active,2208.16,2023-11-26
+ASSET-00843,Power Meter 37W,Switchgear,Mitsubishi Electric,06/25/2008,Active,,24-Jul-2020
+ASSET-00844,Capacitor Bank 45T,Inverter,Mitsubishi Electric,2014-02-28,Standby,4244.3,15-May-2022
+ASSET-00845,Power Meter 99A,Capacitor Bank,Schneider Electric,02-Dec-2019,Decommissioned,3946.39,2023-02-20
+ASSET-00846,Rectifier 45S,Capacitor Bank,Hitachi Energy,2005-04-12,Maintenance,,2020-07-28
+ASSET-00847,Substation 30Q,Power Meter,,2008-01-26,Active,2702.38,07/01/2023
+ASSET-00848,Transformer 17T,Transformer,Schneider Electric,07/02/2005,Standby,1472.41,2024-04-01
+ASSET-00849,Switchgear 26R,Capacitor Bank,Eaton,05/23/2012,Decommissioned,285.28,06/16/2021
+ASSET-00850,Circuit Breaker 84S,Transformer,Eaton,04/20/2019,Active,4981.33,21-Oct-2020
+ASSET-00851,Switchgear 14X,Inverter,,12/16/2021,Offline,2040.04,04-Oct-2022
+ASSET-00852,Transformer 93O,Inverter,Schneider Electric,11-Oct-2020,Standby,,22-Apr-2023
+ASSET-00853,Capacitor Bank 27J,Rectifier,Siemens,01/30/2006,,3727.3,02/17/2021
+ASSET-00854,Transformer 79X,Power Meter,GE Grid,2007-09-24,Decommissioned,505.19,28-Jun-2021
+ASSET-00855,Transformer 68E,Switchgear,Eaton,11/28/2006,,4228.73,14-Sep-2022
+ASSET-00856,Rectifier 83W,Substation,Toshiba,2018-05-09,,518.93,2024-02-06
+ASSET-00857,Inverter 39Y,Circuit Breaker,,2020-12-30,Standby,1717.35,
+ASSET-00858,Circuit Breaker 18C,Capacitor Bank,Toshiba,07/17/2011,Standby,382.99,10/26/2023
+ASSET-00859,Substation 85E,Switchgear,Siemens,2017-12-26,Active,4015.87,06-May-2024
+ASSET-00860,Substation 91D,Rectifier,,24-Feb-2009,Offline,2402.58,23-Dec-2021
+ASSET-00861,Power Meter 88M,Circuit Breaker,Eaton,06/21/2013,,1088.21,
+ASSET-00862,Substation 98J,Power Meter,Mitsubishi Electric,2020-01-27,Active,3988.48,06-Mar-2020
+ASSET-00863,Circuit Breaker 25H,Circuit Breaker,Schneider Electric,2006-02-21,Standby,3275.11,01/20/2021
+ASSET-00864,Power Meter 71R,Substation,Mitsubishi Electric,06-Sep-2020,Standby,1544.14,04-Jan-2022
+ASSET-00865,Power Meter 39F,Circuit Breaker,GE Grid,13-Mar-2008,Maintenance,4030.43,2023-08-24
+ASSET-00866,Capacitor Bank 18C,Power Meter,GE Grid,02/04/2012,Standby,2192.91,2020-09-03
+ASSET-00867,Inverter 07I,Switchgear,Siemens,29-Mar-2018,Active,2722.74,03/03/2021
+ASSET-00868,Switchgear 86D,Substation,Mitsubishi Electric,08/15/2015,Maintenance,1040.38,03/29/2024
+ASSET-00869,Capacitor Bank 90J,Transformer,Hitachi Energy,26-May-2010,,2041.39,2021-09-19
+ASSET-00870,Inverter 74U,Rectifier,Toshiba,09-Jun-2006,,3143.57,2023-03-13
+ASSET-00871,Inverter 06Q,Circuit Breaker,Toshiba,2022-09-22,Decommissioned,2293.48,2020-04-27
+ASSET-00872,Inverter 03L,Inverter,Hitachi Energy,08/15/2013,Decommissioned,3829.04,
+ASSET-00873,Transformer 10B,Capacitor Bank,Hitachi Energy,2015-03-03,,,2022-10-18
+ASSET-00874,Capacitor Bank 51I,Circuit Breaker,Mitsubishi Electric,2017-04-07,Decommissioned,142.09,
+ASSET-00875,Switchgear 01E,Transformer,,2012-05-30,,3531.49,03-May-2020
+ASSET-00876,Rectifier 04A,Circuit Breaker,Schneider Electric,11-Jan-2013,Maintenance,4320.41,13-Jul-2023
+ASSET-00877,Inverter 22X,Power Meter,Siemens,10/10/2019,Decommissioned,2905.37,2022-06-15
+ASSET-00878,Switchgear 65Y,Switchgear,Hitachi Energy,2005-07-07,,1104.12,12-Dec-2021
+ASSET-00879,Rectifier 76Y,Switchgear,,25-May-2014,Maintenance,4812.48,10/26/2022
+ASSET-00880,Circuit Breaker 18I,Inverter,Siemens,01/26/2009,Maintenance,,2022-01-22
+ASSET-00881,Rectifier 51L,Rectifier,Eaton,2013-04-10,Offline,2363.11,17-Jun-2020
+ASSET-00882,Circuit Breaker 86H,Inverter,Siemens,06-Jun-2006,Active,4688.96,10-Feb-2022
+ASSET-00883,Substation 23A,Rectifier,,04-Mar-2021,Standby,2686.96,22-Nov-2021
+ASSET-00884,Rectifier 04D,Power Meter,,04/11/2010,Maintenance,3091.39,31-Mar-2023
+ASSET-00885,Circuit Breaker 86I,Capacitor Bank,GE Grid,2008-01-18,Standby,3857.14,2022-09-26
+ASSET-00886,Inverter 63P,Rectifier,Schneider Electric,05/14/2010,Maintenance,,06-Oct-2023
+ASSET-00887,Transformer 75J,Switchgear,ABB,10-Feb-2008,Active,2852.28,2020-01-19
+ASSET-00888,Rectifier 43U,Switchgear,GE Grid,07-Jul-2016,Decommissioned,3152.45,2024-03-07
+ASSET-00889,Power Meter 10Z,Transformer,,2007-01-17,,2635.23,2021-08-20
+ASSET-00890,Circuit Breaker 69X,Rectifier,Eaton,05-Feb-2017,Offline,1853.16,2021-03-15
+ASSET-00891,Capacitor Bank 03N,Power Meter,Siemens,28-Mar-2010,Standby,781.33,2021-01-25
+ASSET-00892,Circuit Breaker 11M,Transformer,GE Grid,2008-08-27,Active,794.84,
+ASSET-00893,Rectifier 07M,Transformer,Mitsubishi Electric,2021-08-07,Maintenance,3442.27,2021-09-26
+ASSET-00894,Circuit Breaker 03V,Substation,Hitachi Energy,12-Oct-2015,Standby,1536.36,2024-04-25
+ASSET-00895,Switchgear 06C,Switchgear,Schneider Electric,10/26/2016,Active,2205.17,17-Aug-2023
+ASSET-00896,Capacitor Bank 38N,Inverter,Schneider Electric,2011-07-27,Maintenance,1627.33,
+ASSET-00897,Rectifier 02G,Inverter,GE Grid,11/08/2017,,4159.56,25-May-2021
+ASSET-00898,Transformer 43U,Power Meter,Hitachi Energy,08/02/2009,Active,368.92,2021-09-05
+ASSET-00899,Switchgear 95K,Rectifier,,05/06/2006,Offline,1057.61,2023-08-10
+ASSET-00900,Capacitor Bank 95P,Transformer,,21-Nov-2019,Standby,2091.57,
+ASSET-00901,Power Meter 42Q,Switchgear,Hitachi Energy,11-Jan-2015,,4127.37,05-Jun-2022
+ASSET-00902,Circuit Breaker 83A,Rectifier,,2021-09-04,Maintenance,3247.91,24-Oct-2023
+ASSET-00903,Circuit Breaker 44D,Transformer,GE Grid,09-May-2011,Maintenance,1319.41,09/17/2021
+ASSET-00904,Substation 89V,Rectifier,Toshiba,10/30/2016,,3026.1,2024-02-03
+ASSET-00905,Capacitor Bank 26J,Substation,Eaton,12/09/2020,Standby,2059.04,01/22/2023
+ASSET-00906,Circuit Breaker 70W,Rectifier,Schneider Electric,2010-06-16,Maintenance,612.11,2023-03-19
+ASSET-00907,Substation 68U,Inverter,Toshiba,04/11/2010,Maintenance,999.98,01/02/2024
+ASSET-00908,Substation 66J,Capacitor Bank,Siemens,01/23/2015,Maintenance,1265.65,06-Aug-2023
+ASSET-00909,Rectifier 46L,Rectifier,ABB,06/29/2017,Active,4144.78,2023-09-08
+ASSET-00910,Circuit Breaker 87P,Substation,Siemens,09-Jan-2005,Active,2347.59,
+ASSET-00911,Switchgear 34T,Rectifier,GE Grid,03/20/2022,Standby,2821.13,
+ASSET-00912,Power Meter 27D,Circuit Breaker,GE Grid,2011-04-25,Offline,2208.86,09/15/2020
+ASSET-00913,Switchgear 86A,Substation,Siemens,22-May-2017,Standby,3252.26,19-Apr-2021
+ASSET-00914,Switchgear 88I,Capacitor Bank,Toshiba,02/15/2013,Offline,233.17,06/29/2021
+ASSET-00915,Circuit Breaker 63Q,Circuit Breaker,Siemens,27-Feb-2007,Decommissioned,838.82,03/28/2023
+ASSET-00916,Inverter 35P,Substation,Hitachi Energy,2018-03-09,Maintenance,,08/08/2022
+ASSET-00917,Transformer 17X,Switchgear,GE Grid,31-Oct-2022,Offline,1329.06,05/29/2022
+ASSET-00918,Substation 18U,Transformer,Schneider Electric,06-Dec-2021,Maintenance,,2024-02-02
+ASSET-00919,Circuit Breaker 30R,Substation,Hitachi Energy,31-Mar-2010,Offline,3310.42,2022-11-01
+ASSET-00920,Rectifier 69M,Capacitor Bank,Schneider Electric,08/20/2014,,921.13,2023-12-28
+ASSET-00921,Substation 01M,Power Meter,Hitachi Energy,11-Dec-2018,,4269.98,
+ASSET-00922,Power Meter 98N,Transformer,Siemens,2015-12-16,Standby,4820.75,2020-01-13
+ASSET-00923,Inverter 73V,Substation,Siemens,11-Apr-2008,Active,2454.92,04-Apr-2024
+ASSET-00924,Transformer 40N,Transformer,Schneider Electric,2007-04-09,Maintenance,148.55,03/08/2023
+ASSET-00925,Circuit Breaker 31V,Rectifier,Schneider Electric,2009-06-01,Active,4304.94,06/10/2023
+ASSET-00926,Power Meter 73S,Substation,,2006-01-24,Offline,465.45,11-May-2023
+ASSET-00927,Capacitor Bank 93Z,Circuit Breaker,Hitachi Energy,08/23/2008,Standby,,03/05/2023
+ASSET-00928,Inverter 38U,Capacitor Bank,ABB,2011-07-10,Offline,4342.5,02/29/2024
+ASSET-00929,Switchgear 46D,Inverter,Hitachi Energy,31-Jan-2006,Decommissioned,4507.85,08/09/2020
+ASSET-00930,Inverter 85T,Inverter,Mitsubishi Electric,23-Mar-2018,Decommissioned,2064.68,2020-04-30
+ASSET-00931,Power Meter 45G,Capacitor Bank,ABB,02-Sep-2021,Decommissioned,1849.0,10-Apr-2023
+ASSET-00932,Circuit Breaker 77G,Power Meter,Hitachi Energy,2013-09-16,Offline,3304.28,2021-05-19
+ASSET-00933,Inverter 75N,Capacitor Bank,Eaton,2017-06-19,Decommissioned,497.02,09/17/2023
+ASSET-00934,Circuit Breaker 55A,Rectifier,Hitachi Energy,2007-05-31,Offline,4718.65,18-Dec-2022
+ASSET-00935,Rectifier 09O,Capacitor Bank,Schneider Electric,08-Feb-2012,Offline,3634.96,27-Feb-2024
+ASSET-00936,Circuit Breaker 20Q,Capacitor Bank,Schneider Electric,2021-09-20,Standby,745.77,17-Feb-2023
+ASSET-00937,Power Meter 89L,Transformer,,04-Dec-2020,Maintenance,604.07,28-Jun-2020
+ASSET-00938,Transformer 64J,Inverter,Toshiba,01/25/2007,Active,3685.68,04/12/2023
+ASSET-00939,Rectifier 35O,Power Meter,Hitachi Energy,02/26/2019,Maintenance,4668.03,2022-02-05
+ASSET-00940,Transformer 69P,Transformer,Schneider Electric,26-Dec-2006,Active,2633.69,
+ASSET-00941,Inverter 78P,Inverter,Hitachi Energy,17-Jan-2014,Active,4153.46,
+ASSET-00942,Switchgear 54W,Capacitor Bank,GE Grid,21-May-2006,Offline,4750.89,28-Mar-2020
+ASSET-00943,Capacitor Bank 77D,Inverter,Schneider Electric,05/25/2007,,4661.2,04/04/2021
+ASSET-00944,Power Meter 25K,Switchgear,Mitsubishi Electric,2007-08-27,Decommissioned,1296.45,16-Nov-2023
+ASSET-00945,Transformer 28F,Substation,Eaton,2022-09-04,Decommissioned,4428.6,04/02/2021
+ASSET-00946,Capacitor Bank 28P,Substation,,11-Jun-2008,Maintenance,1228.48,07-Feb-2022
+ASSET-00947,Substation 08C,Circuit Breaker,Schneider Electric,10-Nov-2012,Decommissioned,655.27,2021-05-16
+ASSET-00948,Circuit Breaker 10W,Rectifier,Schneider Electric,2018-02-10,Standby,,2020-12-28
+ASSET-00949,Transformer 06I,Capacitor Bank,Siemens,29-Jul-2011,Offline,1679.97,04/09/2023
+ASSET-00950,Rectifier 31T,Capacitor Bank,Mitsubishi Electric,19-Jun-2013,Decommissioned,,06-Sep-2020
+ASSET-00951,Power Meter 20N,Switchgear,Siemens,02-Feb-2011,Decommissioned,1980.26,08/09/2021
+ASSET-00952,Circuit Breaker 87X,Switchgear,Schneider Electric,16-Feb-2019,Decommissioned,3754.45,05/30/2021
+ASSET-00953,Capacitor Bank 09O,Rectifier,Hitachi Energy,04-Aug-2008,Maintenance,1217.89,24-Feb-2022
+ASSET-00954,Power Meter 97Q,Power Meter,GE Grid,07-Mar-2017,Offline,2143.2,27-Jul-2022
+ASSET-00955,Transformer 70A,Inverter,ABB,10-Aug-2020,Standby,764.18,04-Apr-2023
+ASSET-00956,Switchgear 88A,Circuit Breaker,Toshiba,2019-07-14,Decommissioned,917.01,
+ASSET-00957,Rectifier 00H,Switchgear,Schneider Electric,2010-09-05,Active,4851.12,02-Jul-2023
+ASSET-00958,Substation 48S,Transformer,,31-Aug-2018,Maintenance,2225.4,2020-10-03
+ASSET-00959,Power Meter 08S,Substation,ABB,26-Jun-2016,Decommissioned,,2022-12-05
+ASSET-00960,Switchgear 62G,Capacitor Bank,GE Grid,20-May-2010,Decommissioned,2967.93,15-Apr-2022
+ASSET-00961,Transformer 18J,Substation,,01/28/2020,Maintenance,2477.27,12-Oct-2021
+ASSET-00962,Rectifier 33N,Switchgear,Hitachi Energy,22-Sep-2015,Standby,1904.79,21-May-2023
+ASSET-00963,Circuit Breaker 84W,Switchgear,Schneider Electric,01/18/2016,Active,4746.12,2022-08-15
+ASSET-00964,Capacitor Bank 46F,Transformer,ABB,12-Jan-2019,Active,1616.63,06/07/2021
+ASSET-00965,Transformer 56D,Transformer,Hitachi Energy,27-Aug-2019,Standby,,2020-01-05
+ASSET-00966,Inverter 93S,Substation,Toshiba,03-Jan-2016,,3429.56,04-Aug-2020
+ASSET-00967,Substation 34R,Rectifier,Siemens,11-Mar-2013,Decommissioned,4818.41,22-Jul-2023
+ASSET-00968,Substation 10F,Substation,Eaton,04/12/2012,,4403.2,
+ASSET-00969,Circuit Breaker 66Y,Switchgear,GE Grid,08/24/2013,Maintenance,4688.01,
+ASSET-00970,Rectifier 87D,Substation,GE Grid,05/24/2020,Maintenance,1846.84,2023-08-31
+ASSET-00971,Transformer 02F,Capacitor Bank,ABB,2018-07-06,Maintenance,3592.57,07/02/2021
+ASSET-00972,Transformer 76P,Rectifier,Hitachi Energy,03/07/2006,Maintenance,4115.76,02-Aug-2021
+ASSET-00973,Switchgear 59G,Switchgear,Eaton,22-Jul-2005,Active,154.32,2021-02-21
+ASSET-00974,Inverter 80O,Switchgear,ABB,08/06/2009,Maintenance,,2024-02-20
+ASSET-00975,Capacitor Bank 39E,Substation,,03/23/2005,Standby,3048.78,2024-04-10
+ASSET-00976,Rectifier 40E,Inverter,Siemens,2012-07-20,,4215.29,01-Nov-2023
+ASSET-00977,Power Meter 48K,Circuit Breaker,Mitsubishi Electric,2015-09-19,Decommissioned,3328.01,2021-10-22
+ASSET-00978,Capacitor Bank 02U,Switchgear,,23-May-2014,Offline,4707.2,2021-09-16
+ASSET-00979,Inverter 03L,Power Meter,Mitsubishi Electric,25-May-2022,Standby,,
+ASSET-00980,Capacitor Bank 26E,Power Meter,Schneider Electric,2010-04-07,Offline,3954.57,03/16/2022
+ASSET-00981,Transformer 42K,Switchgear,Mitsubishi Electric,04/14/2006,Standby,1236.4,
+ASSET-00982,Rectifier 39Y,Circuit Breaker,Toshiba,2017-02-06,Maintenance,2786.0,
+ASSET-00983,Capacitor Bank 85Y,Inverter,,09/17/2009,Offline,1580.88,2021-05-31
+ASSET-00984,Circuit Breaker 21G,Switchgear,,28-Jun-2017,Maintenance,4794.49,2022-06-29
+ASSET-00985,Substation 50G,Capacitor Bank,Mitsubishi Electric,2013-07-03,Standby,1846.13,2023-03-19
+ASSET-00986,Power Meter 63E,Circuit Breaker,ABB,09/20/2013,Active,4070.64,2022-05-09
+ASSET-00987,Switchgear 59X,Circuit Breaker,Toshiba,17-Feb-2008,Active,654.17,2022-11-29
+ASSET-00988,Rectifier 99Z,Substation,GE Grid,09-Aug-2018,Active,4341.42,12/30/2021
+ASSET-00989,Rectifier 50O,Inverter,Schneider Electric,26-May-2012,Active,4295.35,
+ASSET-00990,Switchgear 47F,Capacitor Bank,Toshiba,18-Aug-2007,Decommissioned,1972.93,2020-11-09
+ASSET-00991,Power Meter 35J,Rectifier,ABB,01/19/2016,Active,4553.46,07/08/2020
+ASSET-00992,Transformer 66L,Substation,Siemens,11/19/2010,Standby,1995.23,23-Jan-2020
+ASSET-00993,Power Meter 96F,Power Meter,Eaton,31-Mar-2008,Active,4891.06,2020-05-10
+ASSET-00994,Power Meter 94Z,Capacitor Bank,Siemens,2015-03-23,Decommissioned,1314.89,
+ASSET-00995,Substation 31F,Power Meter,Hitachi Energy,2017-12-25,Maintenance,496.74,01/23/2020
+ASSET-00996,Capacitor Bank 42Y,Capacitor Bank,,11/26/2006,,4122.4,06/03/2024
+ASSET-00997,Circuit Breaker 26U,Capacitor Bank,ABB,11/02/2016,Maintenance,1215.53,02/18/2024
+ASSET-00998,Switchgear 51F,Inverter,ABB,2019-03-05,Maintenance,,13-Nov-2022
+ASSET-00999,Transformer 04C,Circuit Breaker,Hitachi Energy,18-Sep-2012,Offline,,08/27/2023
+ASSET-01000,Rectifier 54G,Capacitor Bank,Schneider Electric,23-May-2005,,4583.66,25-Feb-2023
+ASSET-00339,Switchgear  56S,Circuit Breaker,Toshiba,2022-02-26,Standby,3114.71,12/27/2021
+ASSET-00177,Capacitor Bank  80T,Inverter,toshiba,08/29/2016,Offline,,2023-12-09
+ASSET-00075,Transformer 03E,capacitor bank,toshiba,2013-01-31,Offline,4678.46,11-May-2023
+ASSET-00529,transformer 51a,Rectifier,eaton,24-Aug-2010,Active,2791.64,2021-11-28
+ASSET-00743,INVERTER 63K,Substation,Ge Grid,2014-03-09,Active,1290.91,2020-02-04
+ASSET-00867,inverter 07i,switchgear,Siemens,29-Mar-2018,Active,2722.74,03/03/2021
+ASSET-00757,substation 06d,Switchgear,ABB,20-Mar-2021,,,03/19/2021
+ASSET-00154,SUBSTATION 43O,Power Meter,Ge Grid,14-Mar-2017,,3975.85,05-May-2020
+ASSET-00749,substation 68d,POWER METER,Eaton,30-Jul-2009,Offline,387.73,2021-10-03
+ASSET-00955,Transformer 70A,inverter,ABB,10-Aug-2020,,764.18,04-Apr-2023
+ASSET-00996,Capacitor Bank 42Y,Capacitor Bank,Eaton,11/26/2006,Offline,4122.4,06/03/2024
+ASSET-00923,Inverter  73V,Substation,siemens,11-Apr-2008,Active,2454.92,04-Apr-2024
+ASSET-00245,CIRCUIT BREAKER 49R,Rectifier,GE  Grid,2012-12-24,Decommissioned,4643.04,24-Sep-2020
+ASSET-00639,SUBSTATION 51H,Inverter,,08/18/2018,Decommissioned,2591.72,21-Mar-2023
+ASSET-00963,Circuit Breaker 84W,Switchgear,Schneider Electric,01/18/2016,Active,4746.12,2022-08-15
+ASSET-00943,Capacitor  Bank 77D,Inverter,schneider electric,05/25/2007,Decommissioned,4661.2,04/04/2021
+ASSET-00439,inverter 20c,TRANSFORMER,Abb,30-Dec-2011,Active,1895.93,
+ASSET-00230,Rectifier 75V,rectifier,Eaton,28-Apr-2019,,,12/29/2020
+ASSET-00974,Inverter 80O,SWITCHGEAR,abb,08/06/2009,Maintenance,4835.69,2024-02-20
+ASSET-00587,power meter 81p,Circuit  Breaker,,16-Sep-2010,Maintenance,3457.32,
+ASSET-00842,transformer 04y,CIRCUIT BREAKER,Siemens,2005-10-03,Active,2208.16,2023-11-26
+ASSET-00844,CAPACITOR BANK 45T,inverter,Mitsubishi  Electric,2014-02-28,Standby,4244.3,15-May-2022
+ASSET-00821,Rectifier  34U,CIRCUIT BREAKER,GE GRID,2015-03-13,,1664.28,2020-10-10
+ASSET-00771,RECTIFIER 82U,Capacitor Bank,TOSHIBA,2009-12-06,,4578.95,23-Jul-2021
+ASSET-00161,transformer 94c,SWITCHGEAR,MITSUBISHI ELECTRIC,03-Jun-2016,Maintenance,3496.66,2023-09-20
+ASSET-00916,INVERTER 35P,SUBSTATION,HITACHI ENERGY,2018-03-09,Maintenance,725.33,08/08/2022
+ASSET-00150,Switchgear  63R,Capacitor  Bank,Siemens,15-Mar-2006,Maintenance,4880.47,2023-08-07
+ASSET-00404,Transformer 46S,SWITCHGEAR,Schneider  Electric,03/26/2010,Active,,19-Jan-2021
+ASSET-00140,CIRCUIT BREAKER 28C,Substation,Hitachi Energy,2015-03-03,Offline,576.34,2021-04-23
+ASSET-00471,capacitor bank 84d,TRANSFORMER,EATON,11/26/2009,Active,2257.56,17-Oct-2021

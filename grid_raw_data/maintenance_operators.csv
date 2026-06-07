@@ -1,0 +1,79 @@
+op_id,operator_name,maintenance_team,team_lead,hire_date,certification_active,years_experience,contact_email
+OPR-001,Maxwell Barrett,Beta-Team,Vickie Price,2009-04-16,false,6,
+OPR-002,Adam Taylor,Alpha-Team,,01/08/2022,yes,6,joshuathomas@example.net
+OPR-003,Jon Reed,Emergency-Response,Evan Rojas,10/31/2021,,13,vwilliams@example.net
+OPR-004,Samantha Green,Beta-Team,Kevin Warner,2013-07-20,true,22,brandonalvarez@example.com
+OPR-005,Paul Marks,Beta-Team,Keith Thomas,08/10/2008,YES,17,andrew44@example.com
+OPR-006,Bailey Yoder,Beta-Team,Sara Cochran,2021-04-10,0,4,rgarrison@example.org
+OPR-007,Jeffrey Warren,Delta-Team,Kimberly Thompson,2019-06-20,yes,15,dennismccann@example.com
+OPR-008,William Burton,Alpha-Team,Anthony Guzman,08-Jan-2016,True,3,
+OPR-009,Jorge Brown PhD,Gamma-Team,John Rivera,07/06/2021,1,12,lopezjason@example.com
+OPR-010,Christopher Ayala,Alpha-Team,Renee Peterson,2016-09-06,,22,xmalone@example.org
+OPR-011,Megan Wilson,Alpha-Team,Robert Oneill,09-Feb-2016,YES,24,
+OPR-012,April Trevino,Beta-Team,Charles Bush,12-Jan-2022,true,4,kimberlywarren@example.net
+OPR-013,Angel Cox,Emergency-Response,Brian Fox,2003-07-15,YES,21,thompsonnancy@example.org
+OPR-014,Cassidy Horne,Delta-Team,Benjamin Bush,2012-07-28,YES,13,wrightstephen@example.com
+OPR-015,Robert Klein,Delta-Team,Laurie Rogers,08-Nov-2020,True,1,
+OPR-016,Courtney Wright,Delta-Team,William Oconnor,18-Mar-2005,no,6,hreid@example.net
+OPR-017,Erica Mckenzie,Gamma-Team,Mark Freeman,2006-01-07,True,11,allentracy@example.com
+OPR-018,Barbara Nunez,Gamma-Team,Michael Hoffman,10/26/2002,NO,5,susanwells@example.net
+OPR-019,Daniel Black,Emergency-Response,Lisa Kelly,2004-01-24,yes,19,max41@example.com
+OPR-020,James Wiley,Alpha-Team,Robin Gray,01-Feb-2015,True,17,hughesfrank@example.net
+OPR-021,Patricia Collins,Beta-Team,Elizabeth Thompson,02/13/2002,true,13,mercedesholland@example.net
+OPR-022,Jesus Wood,Emergency-Response,,26-Apr-2003,true,22,josephortiz@example.org
+OPR-023,Richard Stevenson,Delta-Team,Patricia Bradley,2009-06-10,yes,15,wellsdavid@example.org
+OPR-024,Jacob Bonilla,Delta-Team,Evan Lamb,16-Apr-2022,1,1,walkercharlene@example.com
+OPR-025,Dr. Morgan Payne PhD,Delta-Team,Margaret Garcia,07/26/2000,YES,16,rodney65@example.com
+OPR-026,Timothy Johnson,Delta-Team,Gary Miller MD,11/12/2022,yes,21,jeffery48@example.net
+OPR-027,Makayla Steele,Gamma-Team,Mark Mccarty,03-Oct-2005,YES,22,asilva@example.net
+OPR-028,George Blake,Gamma-Team,Meagan Daniel,17-Jun-2012,0,13,anna99@example.com
+OPR-029,Oscar Parker,Emergency-Response,Adam Clark,25-Jun-2000,true,14,gabrielle71@example.com
+OPR-030,William Barnes,Gamma-Team,Hayley Buchanan,09/19/2013,no,25,danielle44@example.net
+OPR-031,Valerie Thomas,Emergency-Response,Amber Kim,20-Sep-2022,true,2,jacob83@example.org
+OPR-032,Andrew Hall,Alpha-Team,Christopher Gutierrez,2002-02-03,True,10,rguerrero@example.org
+OPR-033,Jennifer Huang,Emergency-Response,Heather Bennett,25-Jul-2006,0,14,rioswhitney@example.com
+OPR-034,Paul Carpenter,Beta-Team,Rachel Lane,07-Jan-2005,,9,vsullivan@example.org
+OPR-035,Mandy Foster,Beta-Team,Courtney Hayes,2009-01-26,,24,matthewreeves@example.net
+OPR-036,Amy Bates,Gamma-Team,Amanda Smith,11/14/2005,false,21,qknox@example.com
+OPR-037,Eddie Rosales,Beta-Team,Brian Peterson,07/07/2001,1,4,megan82@example.com
+OPR-038,Jenna Decker,Delta-Team,Candace Jones,2020-09-14,True,20,ruizjoyce@example.net
+OPR-039,Jesse Hall,Emergency-Response,Vanessa Morgan,03/13/2017,,15,staceylam@example.net
+OPR-040,Brandy Carrillo,Delta-Team,Dr. Michele Reynolds,19-Nov-2005,,17,walkerjeffrey@example.com
+OPR-041,Brian Cole,Delta-Team,Lisa Hamilton,02/10/2000,yes,12,vfrench@example.com
+OPR-042,Bryan Howard,Gamma-Team,Gary Mccann,25-Apr-2009,yes,25,brenda71@example.com
+OPR-043,Jodi Ford,Alpha-Team,Julian Frost,2011-12-07,0,16,delacruzbrandy@example.net
+OPR-044,Ann Aguirre,Emergency-Response,,08/14/2011,1,23,kennedyjames@example.org
+OPR-045,Michael Morrison,Delta-Team,James Dunn,02-May-2019,True,11,amoreno@example.org
+OPR-046,Scott Hernandez,Gamma-Team,Anthony Smith Jr.,05-Dec-2002,,18,derrickgonzalez@example.com
+OPR-047,Tracy Foster,Beta-Team,Lori Castillo,2015-10-03,1,12,tthomas@example.org
+OPR-048,Edwin Wilkins,Alpha-Team,Daniel Little,2003-12-15,,4,freemancrystal@example.org
+OPR-049,Tristan Bond,Gamma-Team,Kara Wilson,18-Mar-2006,YES,6,cynthia07@example.com
+OPR-050,Krista Davis,Delta-Team,,2002-12-09,0,14,kathleenjackson@example.org
+OPR-051,Riley Martinez,Gamma-Team,Martin Hughes,20-Oct-2010,yes,18,xglover@example.org
+OPR-052,Richard Walker,Delta-Team,James Lopez,2021-04-27,yes,25,
+OPR-053,James Parks,Beta-Team,Jeremiah Baker,2005-10-05,yes,13,ysanford@example.org
+OPR-054,Angela Willis,Emergency-Response,Kristy Hernandez,27-May-2007,yes,22,fergusonjessica@example.org
+OPR-055,Angela Osborn,Emergency-Response,Anne Barnett,09/28/2012,True,3,katherine83@example.org
+OPR-056,Matthew Lamb,Beta-Team,Jennifer Avila,07-Oct-2002,YES,5,simsjohn@example.net
+OPR-057,Ryan Lamb,Delta-Team,Antonio Hughes,05/24/2008,1,1,larry16@example.net
+OPR-058,Tom Williams,Gamma-Team,Tracie Mcdaniel,2021-11-08,YES,11,gary04@example.com
+OPR-059,Jessica Ramsey,Beta-Team,Laura Young,07/07/2004,yes,23,mluna@example.net
+OPR-060,James Simmons MD,Alpha-Team,,10/24/2001,true,19,ryan25@example.com
+OPR-061,Denise Griffin,Beta-Team,Kenneth Black,2009-10-07,no,9,karen26@example.org
+OPR-062,Lucas Jensen,Delta-Team,Vickie Hernandez,2009-06-28,true,7,jeffreymercer@example.org
+OPR-063,Kathleen Andrade,Gamma-Team,,03/24/2019,false,17,lawrencegary@example.com
+OPR-064,Brandon Reyes,Emergency-Response,Daniel Lee,2014-01-31,0,20,brooksdanielle@example.net
+OPR-065,Marvin Robles,Beta-Team,Blake Vega,05/28/2006,YES,24,
+OPR-066,Zachary Stephens,Alpha-Team,Rodney Hernandez,2006-10-11,True,15,williamsdarrell@example.com
+OPR-067,James Reeves,Emergency-Response,Emma Acosta,01/13/2010,yes,14,qmartinez@example.com
+OPR-068,Richard Cooper,Gamma-Team,Angie Hawkins,12/16/2014,1,2,jamiejennings@example.org
+OPR-069,Erica Nelson,Gamma-Team,Shannon Stone,02/22/2003,0,15,robert18@example.com
+OPR-070,Kyle Johnson,Alpha-Team,Alexandria Graves,31-Jan-2012,NO,10,robertroach@example.net
+OPR-071,Diana Stokes,Gamma-Team,Rachael Rodriguez,05/15/2012,,2,campbellkristen@example.com
+OPR-072,Hunter Silva,Gamma-Team,Keith Aguilar,02-Nov-2021,1,4,chelseastrickland@example.net
+OPR-073,Christopher Wright,Emergency-Response,Ariel Garcia,20-Apr-2015,,16,michaelortiz@example.org
+OPR-074,Joseph Moody,Alpha-Team,Rachel Dillon,2005-10-19,yes,15,kelleyrenee@example.net
+OPR-075,Pamela Gould,Emergency-Response,Sherry Baker,11/29/2019,no,12,arivera@example.org
+OPR-049,TRISTAN BOND,gamma-team,Kara Wilson,18-Mar-2006,YES,6,cynthia07@example.com
+OPR-075,Pamela Gould,Emergency-Response,Sherry Baker,11/29/2019,no,12,arivera@example.org
+OPR-017,erica mckenzie,Gamma-Team,,2006-01-07,True,11,allentracy@example.com

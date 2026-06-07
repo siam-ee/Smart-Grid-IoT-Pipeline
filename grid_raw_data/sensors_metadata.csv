@@ -1,0 +1,250 @@
+sens_id,sensor_model,parameter_tracked,unit_price_usd,firmware_version,active_flag,launch_date,calibration_interval_days
+SEN-0001,CurrentMon-5,Reactive Power,616.7,v1.0.3,1,2020-04-24,90.0
+SEN-0002,FreqGuard-7,Frequency,1111.1,v2.3.5,1,2019-02-13,30.0
+SEN-0003,SM-V200,Reactive Power,228.47,v1.2.1,True,24-Oct-2018,60.0
+SEN-0004,VoltTrack-9,Current,1113.52,,1,2022-12-12,
+SEN-0005,SM-V200,Current,205.01,v1.2.1,yes,09/06/2013,30.0
+SEN-0006,GridEye-Pro,Power Factor,346.33,v1.0.3,1,2011-12-15,365.0
+SEN-0007,FreqGuard-7,Temperature,959.85,v2.0.0,true,07/03/2010,90.0
+SEN-0008,FreqGuard-7,Harmonics,2362.06,v2.0.0,True,2012-05-11,180.0
+SEN-0009,CurrentMon-5,Current,1802.04,v1.0.3,yes,03-Jun-2011,365.0
+SEN-0010,CurrentMon-5,Active Power,,v3.1.0,yes,2021-10-07,30.0
+SEN-0011,PowerSense-X1,Temperature,2246.16,v2.0.0,1,07/21/2014,180.0
+SEN-0012,GridEye-Pro,Temperature,519.84,,NO,2018-03-12,60.0
+SEN-0013,SM-V300,Current,81.3,,1,07/26/2011,
+SEN-0014,FreqGuard-7,Voltage,1678.24,v1.0.3,True,17-Jan-2022,30.0
+SEN-0015,SM-V200,Power Factor,858.37,v1.0.3,false,02/02/2021,30.0
+SEN-0016,IoTGrid-A2,Active Power,,v3.1.0,YES,12-Dec-2017,30.0
+SEN-0017,CurrentMon-5,Reactive Power,757.99,v1.2.1,NO,06/08/2018,365.0
+SEN-0018,PowerSense-X1,Power Factor,1547.78,v1.2.1,True,09/21/2018,
+SEN-0019,VoltTrack-9,Active Power,1122.8,,false,04/14/2013,90.0
+SEN-0020,GridEye-Pro,Reactive Power,690.48,,NO,2012-12-10,60.0
+SEN-0021,IoTGrid-A2,Harmonics,1268.91,,1,09-Sep-2021,365.0
+SEN-0022,IoTGrid-A2,Power Factor,888.96,v3.1.0,True,10/13/2014,365.0
+SEN-0023,PowerSense-X1,Temperature,,v1.2.1,True,02-Oct-2011,60.0
+SEN-0024,VoltTrack-9,Voltage,1698.85,v3.4.2,true,15-Jan-2023,60.0
+SEN-0025,PowerSense-X1,Power Factor,1732.77,,no,2015-04-21,30.0
+SEN-0026,SM-V200,Power Factor,1944.52,v1.2.1,NO,02-Jul-2013,30.0
+SEN-0027,CurrentMon-5,Power Factor,,v3.4.2,NO,04/20/2018,90.0
+SEN-0028,VoltTrack-9,Reactive Power,952.58,v3.4.2,NO,08/04/2017,
+SEN-0029,SM-V300,Temperature,2040.29,,yes,23-Feb-2020,90.0
+SEN-0030,VoltTrack-9,Voltage,1877.9,v3.1.0,YES,08/16/2014,180.0
+SEN-0031,IoTGrid-A2,Active Power,,,YES,2020-08-06,180.0
+SEN-0032,GridEye-Pro,Frequency,,,True,05/01/2020,
+SEN-0033,IoTGrid-A2,Reactive Power,656.57,v2.0.0,true,2017-04-21,
+SEN-0034,VoltTrack-9,Harmonics,747.79,v1.0.3,0,08/26/2019,365.0
+SEN-0035,FreqGuard-7,Power Factor,1494.07,v2.0.0,no,12-May-2016,90.0
+SEN-0036,SM-V200,Harmonics,,v2.3.5,True,02/04/2011,
+SEN-0037,CurrentMon-5,Active Power,337.4,v3.4.2,1,2012-11-05,180.0
+SEN-0038,PowerSense-X1,Harmonics,1603.53,v2.0.0,True,09/13/2018,90.0
+SEN-0039,GridEye-Pro,Temperature,1536.44,v2.0.0,True,12/26/2019,90.0
+SEN-0040,GridEye-Pro,Temperature,179.31,UNKNOWN,1,29-Dec-2014,180.0
+SEN-0041,SM-V200,Reactive Power,2423.36,v3.4.2,1,22-Dec-2020,30.0
+SEN-0042,PowerSense-X1,Frequency,,,1,12/29/2015,90.0
+SEN-0043,IoTGrid-A2,Temperature,2058.13,,true,2010-07-06,90.0
+SEN-0044,FreqGuard-7,Current,546.88,UNKNOWN,true,01/22/2013,
+SEN-0045,VoltTrack-9,Temperature,1158.76,v1.0.3,YES,2017-04-22,90.0
+SEN-0046,PowerSense-X1,Reactive Power,318.7,UNKNOWN,1,2016-02-01,365.0
+SEN-0047,SM-V200,Active Power,2359.2,v1.2.1,YES,2011-03-28,
+SEN-0048,FreqGuard-7,Current,,UNKNOWN,yes,03/06/2021,365.0
+SEN-0049,CurrentMon-5,Current,809.57,,no,2016-04-30,
+SEN-0050,FreqGuard-7,Current,,v1.2.1,true,04/06/2023,30.0
+SEN-0051,IoTGrid-A2,Frequency,1921.59,v2.0.0,1,2012-01-30,90.0
+SEN-0052,CurrentMon-5,Current,1371.21,,yes,03-Jun-2015,
+SEN-0053,FreqGuard-7,Power Factor,451.89,v2.3.5,False,09-Mar-2010,365.0
+SEN-0054,FreqGuard-7,Voltage,389.35,v2.3.5,NO,2015-08-06,
+SEN-0055,SM-V300,Current,1092.07,v3.4.2,True,01-Dec-2017,
+SEN-0056,VoltTrack-9,Temperature,1802.08,UNKNOWN,yes,2015-06-22,
+SEN-0057,VoltTrack-9,Harmonics,2237.64,UNKNOWN,YES,2019-07-22,60.0
+SEN-0058,GridEye-Pro,Voltage,1917.64,v2.3.5,YES,07/23/2016,180.0
+SEN-0059,FreqGuard-7,Reactive Power,2127.53,,YES,2020-03-28,
+SEN-0060,SM-V300,Power Factor,1436.04,v1.0.3,0,2018-12-21,
+SEN-0061,PowerSense-X1,Harmonics,920.56,v1.0.3,yes,02-Oct-2011,60.0
+SEN-0062,CurrentMon-5,Harmonics,965.75,v3.1.0,yes,24-Sep-2014,90.0
+SEN-0063,SM-V200,Current,1604.27,v2.3.5,yes,05-May-2020,180.0
+SEN-0064,VoltTrack-9,Reactive Power,364.18,v3.4.2,1,10-Apr-2011,30.0
+SEN-0065,IoTGrid-A2,Voltage,1135.42,v2.0.0,true,12/29/2020,60.0
+SEN-0066,PowerSense-X1,Frequency,1248.43,,YES,08/09/2021,365.0
+SEN-0067,PowerSense-X1,Voltage,,v1.0.3,yes,05/29/2015,
+SEN-0068,IoTGrid-A2,Reactive Power,2384.92,v2.0.0,true,2013-05-16,
+SEN-0069,IoTGrid-A2,Active Power,1993.94,v1.2.1,1,11/05/2010,180.0
+SEN-0070,VoltTrack-9,Frequency,483.98,v1.2.1,true,2018-06-26,
+SEN-0071,PowerSense-X1,Voltage,743.44,UNKNOWN,YES,09/02/2014,60.0
+SEN-0072,GridEye-Pro,Harmonics,2421.32,v2.3.5,yes,2012-01-12,
+SEN-0073,GridEye-Pro,Power Factor,780.97,v2.0.0,YES,2017-09-14,30.0
+SEN-0074,GridEye-Pro,Frequency,2393.04,v2.0.0,True,03/26/2020,60.0
+SEN-0075,SM-V200,Power Factor,227.12,v2.3.5,True,01/22/2020,180.0
+SEN-0076,CurrentMon-5,Current,2433.39,v2.3.5,1,09-Jan-2014,
+SEN-0077,SM-V300,Active Power,,v2.3.5,true,05/13/2010,30.0
+SEN-0078,PowerSense-X1,Power Factor,2051.17,v3.4.2,False,21-Apr-2010,90.0
+SEN-0079,FreqGuard-7,Active Power,1277.96,v2.3.5,1,30-Apr-2023,
+SEN-0080,FreqGuard-7,Voltage,1368.58,v3.1.0,True,01/29/2010,
+SEN-0081,PowerSense-X1,Reactive Power,1322.64,UNKNOWN,yes,2014-11-02,365.0
+SEN-0082,SM-V200,Harmonics,261.46,v3.4.2,YES,2016-11-07,180.0
+SEN-0083,SM-V300,Reactive Power,,v2.0.0,true,28-Jan-2019,365.0
+SEN-0084,CurrentMon-5,Power Factor,1312.45,v1.2.1,yes,09/01/2010,
+SEN-0085,IoTGrid-A2,Active Power,,UNKNOWN,0,2020-12-20,90.0
+SEN-0086,PowerSense-X1,Current,1024.4,v3.4.2,yes,03/08/2011,
+SEN-0087,SM-V200,Active Power,1549.47,,1,08/15/2011,90.0
+SEN-0088,SM-V300,Frequency,580.76,v2.3.5,True,04/22/2022,90.0
+SEN-0089,CurrentMon-5,Current,,v2.3.5,true,09/03/2014,180.0
+SEN-0090,FreqGuard-7,Temperature,,v3.1.0,yes,10/28/2022,365.0
+SEN-0091,PowerSense-X1,Temperature,,v2.3.5,no,2016-10-23,180.0
+SEN-0092,FreqGuard-7,Harmonics,101.44,v3.1.0,0,06/20/2019,90.0
+SEN-0093,GridEye-Pro,Temperature,2327.28,v3.1.0,1,27-May-2018,90.0
+SEN-0094,SM-V200,Temperature,1320.97,v2.3.5,YES,10/20/2010,60.0
+SEN-0095,SM-V300,Frequency,1299.24,v3.1.0,true,29-Jan-2015,30.0
+SEN-0096,GridEye-Pro,Voltage,1823.8,v3.1.0,True,09/25/2017,365.0
+SEN-0097,FreqGuard-7,Reactive Power,,UNKNOWN,YES,2020-11-27,365.0
+SEN-0098,IoTGrid-A2,Frequency,2142.99,v1.2.1,yes,12-May-2016,
+SEN-0099,VoltTrack-9,Temperature,797.2,v2.3.5,1,2011-10-01,90.0
+SEN-0100,PowerSense-X1,Voltage,729.81,v1.0.3,yes,2013-10-23,365.0
+SEN-0101,FreqGuard-7,Harmonics,368.23,v3.1.0,1,2010-03-06,30.0
+SEN-0102,SM-V300,Harmonics,621.91,v3.4.2,False,10/16/2011,180.0
+SEN-0103,IoTGrid-A2,Voltage,1371.23,v2.3.5,True,12-Sep-2021,180.0
+SEN-0104,FreqGuard-7,Active Power,786.26,v3.1.0,yes,2017-05-31,
+SEN-0105,VoltTrack-9,Voltage,1627.87,v3.1.0,true,2012-11-23,90.0
+SEN-0106,IoTGrid-A2,Harmonics,2359.75,UNKNOWN,YES,02-Apr-2013,90.0
+SEN-0107,CurrentMon-5,Active Power,752.17,v3.4.2,True,11-Apr-2016,30.0
+SEN-0108,SM-V200,Temperature,401.79,UNKNOWN,no,31-Jan-2010,
+SEN-0109,SM-V300,Active Power,2193.59,v3.4.2,YES,11/23/2010,180.0
+SEN-0110,SM-V300,Current,204.68,v1.2.1,YES,2023-05-10,
+SEN-0111,SM-V300,Voltage,2451.66,v3.4.2,yes,2011-11-20,60.0
+SEN-0112,SM-V300,Active Power,2474.68,v1.0.3,1,2015-03-06,180.0
+SEN-0113,IoTGrid-A2,Power Factor,588.13,v1.2.1,yes,06/27/2014,
+SEN-0114,GridEye-Pro,Reactive Power,361.17,v2.0.0,true,14-Sep-2021,
+SEN-0115,SM-V200,Active Power,,v1.0.3,True,06/21/2023,365.0
+SEN-0116,IoTGrid-A2,Voltage,1611.09,v1.2.1,true,05-Aug-2014,90.0
+SEN-0117,VoltTrack-9,Current,,UNKNOWN,true,2012-11-24,365.0
+SEN-0118,SM-V300,Reactive Power,865.44,,YES,12/05/2019,
+SEN-0119,PowerSense-X1,Harmonics,2370.36,v2.0.0,YES,2012-01-16,
+SEN-0120,FreqGuard-7,Frequency,2219.25,v3.1.0,no,2015-06-08,60.0
+SEN-0121,IoTGrid-A2,Current,718.97,v2.3.5,yes,24-Oct-2022,90.0
+SEN-0122,FreqGuard-7,Power Factor,403.34,v1.2.1,True,12-Jan-2017,180.0
+SEN-0123,VoltTrack-9,Reactive Power,2253.97,v1.0.3,yes,08-Aug-2017,90.0
+SEN-0124,PowerSense-X1,Current,793.65,v1.0.3,True,31-Jan-2012,
+SEN-0125,SM-V300,Harmonics,2464.33,v2.0.0,1,2018-12-23,
+SEN-0126,CurrentMon-5,Voltage,1594.81,v2.0.0,true,10/31/2019,30.0
+SEN-0127,SM-V300,Power Factor,105.19,UNKNOWN,0,04/01/2021,180.0
+SEN-0128,PowerSense-X1,Temperature,,UNKNOWN,1,10/10/2014,
+SEN-0129,FreqGuard-7,Frequency,1847.75,UNKNOWN,true,23-Feb-2023,60.0
+SEN-0130,SM-V200,Harmonics,756.85,UNKNOWN,true,2018-03-19,
+SEN-0131,FreqGuard-7,Reactive Power,699.49,UNKNOWN,YES,07/25/2011,365.0
+SEN-0132,IoTGrid-A2,Active Power,,v1.2.1,1,01/14/2023,30.0
+SEN-0133,SM-V300,Temperature,1670.71,v2.0.0,true,2022-02-07,30.0
+SEN-0134,SM-V300,Active Power,2180.52,v2.3.5,YES,03-Jan-2016,180.0
+SEN-0135,GridEye-Pro,Reactive Power,2352.42,,True,15-Feb-2014,90.0
+SEN-0136,SM-V300,Power Factor,1491.49,UNKNOWN,YES,04-Jan-2021,30.0
+SEN-0137,PowerSense-X1,Temperature,1828.7,UNKNOWN,True,03-Jul-2013,180.0
+SEN-0138,PowerSense-X1,Current,1745.24,v3.1.0,yes,2011-04-30,90.0
+SEN-0139,SM-V200,Harmonics,2368.49,,YES,2018-06-01,
+SEN-0140,IoTGrid-A2,Harmonics,702.78,v1.2.1,true,2013-08-13,30.0
+SEN-0141,CurrentMon-5,Power Factor,,v1.2.1,YES,2021-05-29,30.0
+SEN-0142,SM-V300,Power Factor,1542.51,UNKNOWN,0,12/18/2017,90.0
+SEN-0143,SM-V200,Active Power,578.9,v1.2.1,YES,03/13/2013,60.0
+SEN-0144,PowerSense-X1,Reactive Power,1150.09,,true,10/12/2011,90.0
+SEN-0145,GridEye-Pro,Voltage,864.72,v3.4.2,yes,20-Jul-2013,90.0
+SEN-0146,PowerSense-X1,Active Power,573.48,v1.2.1,yes,16-Dec-2022,365.0
+SEN-0147,SM-V300,Frequency,1604.12,v1.0.3,true,09/29/2018,
+SEN-0148,VoltTrack-9,Current,,v3.4.2,True,12/09/2022,365.0
+SEN-0149,SM-V200,Frequency,1037.02,v3.4.2,True,01/20/2022,60.0
+SEN-0150,SM-V300,Temperature,1159.46,v1.2.1,False,2021-02-23,
+SEN-0151,SM-V300,Voltage,1846.14,,yes,2018-08-01,
+SEN-0152,VoltTrack-9,Power Factor,1130.05,v3.4.2,false,2012-03-19,90.0
+SEN-0153,CurrentMon-5,Reactive Power,438.97,v1.0.3,True,03/09/2016,
+SEN-0154,PowerSense-X1,Reactive Power,1239.2,v3.4.2,true,12-Sep-2017,
+SEN-0155,FreqGuard-7,Active Power,1280.23,v2.3.5,True,2018-09-26,60.0
+SEN-0156,SM-V200,Voltage,1191.72,v2.0.0,yes,04/09/2023,180.0
+SEN-0157,GridEye-Pro,Power Factor,2053.75,v1.0.3,yes,2013-03-13,365.0
+SEN-0158,VoltTrack-9,Frequency,506.19,v3.4.2,True,09/23/2014,30.0
+SEN-0159,SM-V200,Harmonics,,v1.0.3,yes,17-Oct-2012,
+SEN-0160,VoltTrack-9,Temperature,2362.92,v3.4.2,YES,24-Mar-2015,60.0
+SEN-0161,IoTGrid-A2,Current,516.58,v3.1.0,yes,2021-01-11,30.0
+SEN-0162,PowerSense-X1,Reactive Power,762.55,v1.0.3,yes,07/04/2012,180.0
+SEN-0163,IoTGrid-A2,Harmonics,830.59,v2.3.5,NO,28-Oct-2011,
+SEN-0164,CurrentMon-5,Harmonics,,UNKNOWN,true,2011-11-16,60.0
+SEN-0165,CurrentMon-5,Power Factor,2058.35,v3.1.0,YES,04/14/2010,
+SEN-0166,GridEye-Pro,Active Power,1743.43,UNKNOWN,yes,03/08/2013,
+SEN-0167,SM-V300,Reactive Power,534.59,v1.2.1,True,06/27/2010,180.0
+SEN-0168,SM-V200,Reactive Power,427.32,v1.0.3,yes,05-Apr-2021,180.0
+SEN-0169,GridEye-Pro,Power Factor,1111.88,v1.2.1,False,09/13/2017,180.0
+SEN-0170,SM-V200,Current,1181.16,,YES,2014-07-09,30.0
+SEN-0171,GridEye-Pro,Current,1641.19,,true,2019-05-13,90.0
+SEN-0172,PowerSense-X1,Voltage,,v1.0.3,true,01/12/2016,90.0
+SEN-0173,VoltTrack-9,Power Factor,1832.82,v1.2.1,1,2013-08-10,
+SEN-0174,GridEye-Pro,Power Factor,412.24,v1.0.3,yes,02-Oct-2016,90.0
+SEN-0175,PowerSense-X1,Active Power,1896.07,v1.0.3,yes,01-May-2017,
+SEN-0176,GridEye-Pro,Voltage,108.53,v3.1.0,yes,2015-09-05,365.0
+SEN-0177,CurrentMon-5,Frequency,321.35,UNKNOWN,true,07/05/2017,180.0
+SEN-0178,VoltTrack-9,Voltage,1009.26,,yes,2016-04-16,
+SEN-0179,PowerSense-X1,Active Power,346.29,v2.3.5,1,02-Nov-2010,90.0
+SEN-0180,FreqGuard-7,Reactive Power,112.8,v1.2.1,YES,04-Jul-2016,365.0
+SEN-0181,SM-V300,Voltage,,UNKNOWN,yes,2017-03-10,
+SEN-0182,VoltTrack-9,Reactive Power,2341.92,v1.2.1,1,2015-01-01,
+SEN-0183,VoltTrack-9,Harmonics,399.87,,true,2016-11-07,
+SEN-0184,FreqGuard-7,Temperature,1943.68,v3.4.2,YES,02/09/2020,
+SEN-0185,PowerSense-X1,Temperature,727.73,v1.2.1,1,04-Jan-2019,60.0
+SEN-0186,FreqGuard-7,Harmonics,,v3.4.2,1,26-May-2018,180.0
+SEN-0187,IoTGrid-A2,Current,1531.12,v3.1.0,False,2017-05-18,365.0
+SEN-0188,SM-V300,Reactive Power,1997.61,v3.4.2,true,2021-08-03,60.0
+SEN-0189,VoltTrack-9,Frequency,102.74,v2.0.0,true,2020-12-30,
+SEN-0190,FreqGuard-7,Power Factor,1995.82,v2.3.5,True,2011-11-22,90.0
+SEN-0191,PowerSense-X1,Power Factor,1392.54,v2.3.5,True,2011-12-17,30.0
+SEN-0192,GridEye-Pro,Frequency,2060.18,v3.4.2,1,10-Aug-2010,90.0
+SEN-0193,SM-V300,Temperature,,v2.0.0,YES,2014-07-12,365.0
+SEN-0194,VoltTrack-9,Current,285.62,v2.3.5,1,14-Feb-2011,
+SEN-0195,GridEye-Pro,Temperature,416.94,,true,09/20/2011,
+SEN-0196,CurrentMon-5,Frequency,1918.41,v3.4.2,yes,08-Nov-2013,365.0
+SEN-0197,PowerSense-X1,Reactive Power,2239.58,v3.4.2,True,25-Nov-2021,60.0
+SEN-0198,FreqGuard-7,Frequency,,v1.0.3,1,11/18/2016,180.0
+SEN-0199,PowerSense-X1,Harmonics,823.87,v2.0.0,true,2016-09-07,180.0
+SEN-0200,CurrentMon-5,Current,1238.96,v1.0.3,True,28-Sep-2013,30.0
+SEN-0201,FreqGuard-7,Power Factor,670.02,v1.2.1,true,10/07/2021,60.0
+SEN-0202,FreqGuard-7,Frequency,1395.33,v1.0.3,0,2018-06-04,365.0
+SEN-0203,SM-V200,Power Factor,727.25,v3.4.2,1,2012-11-28,180.0
+SEN-0204,GridEye-Pro,Frequency,1395.54,v1.0.3,no,01-Dec-2015,
+SEN-0205,SM-V300,Current,131.32,v3.1.0,1,25-Nov-2014,90.0
+SEN-0206,VoltTrack-9,Power Factor,187.75,UNKNOWN,yes,02/23/2020,365.0
+SEN-0207,SM-V300,Reactive Power,,v1.2.1,yes,2022-06-27,
+SEN-0208,SM-V300,Voltage,328.21,v3.1.0,False,2011-08-09,
+SEN-0209,FreqGuard-7,Temperature,,v1.2.1,yes,25-Jul-2018,90.0
+SEN-0210,SM-V300,Frequency,1084.99,v1.0.3,YES,08/01/2020,180.0
+SEN-0211,CurrentMon-5,Power Factor,82.93,v2.3.5,yes,07/29/2022,90.0
+SEN-0212,SM-V300,Reactive Power,622.84,UNKNOWN,1,2021-09-14,180.0
+SEN-0213,CurrentMon-5,Voltage,628.55,v2.3.5,1,11/23/2012,180.0
+SEN-0214,CurrentMon-5,Frequency,1012.63,v3.4.2,true,2021-08-05,180.0
+SEN-0215,VoltTrack-9,Current,935.01,v2.3.5,True,2012-11-01,180.0
+SEN-0216,PowerSense-X1,Voltage,,v3.1.0,YES,08/26/2015,180.0
+SEN-0217,GridEye-Pro,Reactive Power,2310.49,v3.4.2,true,2012-05-31,30.0
+SEN-0218,VoltTrack-9,Reactive Power,1736.29,UNKNOWN,True,05/01/2021,
+SEN-0219,SM-V200,Temperature,1741.97,v2.0.0,YES,04/13/2017,30.0
+SEN-0220,SM-V300,Frequency,1809.94,v3.1.0,1,2010-05-10,180.0
+SEN-0221,SM-V300,Current,80.03,LEGACY,NO,2013-05-30,
+SEN-0222,PowerSense-X1,Temperature,,LEGACY,NO,2009-07-28,
+SEN-0223,VoltTrack-9,Harmonics,167.14,LEGACY,NO,18-Dec-2014,
+SEN-0224,GridEye-Pro,Active Power,149.74,LEGACY,NO,2013-08-04,
+SEN-0225,CurrentMon-5,Voltage,227.09,LEGACY,NO,14-Jun-2009,
+SEN-0226,PowerSense-X1,Current,421.09,LEGACY,NO,23-Apr-2014,
+SEN-0227,VoltTrack-9,Voltage,679.56,LEGACY,NO,2012-08-25,
+SEN-0228,SM-V200,Frequency,399.55,LEGACY,NO,01/19/2012,
+SEN-0229,FreqGuard-7,Power Factor,120.07,LEGACY,NO,06/20/2010,
+SEN-0230,PowerSense-X1,Harmonics,167.7,LEGACY,NO,2013-09-04,
+SEN-0231,FreqGuard-7,Power Factor,371.28,LEGACY,NO,01/03/2013,
+SEN-0232,SM-V200,Frequency,787.54,LEGACY,NO,15-Feb-2011,
+SEN-0233,IoTGrid-A2,Power Factor,670.6,LEGACY,NO,05/04/2010,
+SEN-0234,IoTGrid-A2,Temperature,686.04,LEGACY,NO,13-Apr-2011,
+SEN-0235,SM-V200,Temperature,473.64,LEGACY,NO,2014-10-21,
+SEN-0236,SM-V300,Voltage,671.61,LEGACY,NO,12/12/2011,
+SEN-0237,SM-V200,Harmonics,570.55,LEGACY,NO,12/02/2014,
+SEN-0238,VoltTrack-9,Frequency,698.71,LEGACY,NO,2009-04-05,
+SEN-0239,SM-V300,Current,524.35,LEGACY,NO,05/30/2010,
+SEN-0240,CurrentMon-5,Current,391.29,LEGACY,NO,08-Jan-2009,
+SEN-0176,GridEye-Pro,Voltage,,v3.1.0,yes,2015-09-05,365.0
+SEN-0197,PowerSense-X1,Reactive Power,2239.58,v3.4.2,True,25-Nov-2021,60.0
+SEN-0026,SM-V200,Power Factor,1944.52,,NO,02-Jul-2013,30.0
+SEN-0068,IoTGrid-A2,Reactive Power,2384.92,v2.0.0,true,2013-05-16,
+SEN-0212,SM-V300,Reactive Power,622.84,,1,2021-09-14,
+SEN-0152,VoltTrack-9,Power Factor,1130.05,v3.4.2,false,2012-03-19,90.0
+SEN-0104,FreqGuard-7,Active Power,,v3.1.0,yes,2017-05-31,365.0
+SEN-0093,GridEye-Pro,Temperature,2327.28,v3.1.0,1,27-May-2018,90.0
+SEN-0186,FreqGuard-7,Harmonics,2351.41,v3.4.2,1,26-May-2018,180.0
